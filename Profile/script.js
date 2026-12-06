@@ -1,378 +1,209 @@
-/* ============================================================
-   DOM + Event Listeners
-   ============================================================ */
 (() => {
   'use strict';
 
-  const $  = (sel, root = document) => root.querySelector(sel);
-  const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
-  const html = document.documentElement;
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const root = document.documentElement;
+  const store = {
+    get: k => { try { return localStorage.getItem(k); } catch { return null; } },
+    set: (k, v) => { try { localStorage.setItem(k, v); } catch { /* ignore */ } }
+  };
 
-  const storeGet = key => { try { return localStorage.getItem(key); } catch { return null; } };
-  const storeSet = (key, value) => { try { localStorage.setItem(key, value); } catch { /* storage unavailable */ } };
-
-  /* ---------- 1) Translations ---------- */
-  const translations = {
-    en: {
-      skip_link: 'Skip to content',
-      brand_name: 'Gena Alotaibi',
-      brand_aria: 'Gena Alotaibi, home',
-      nav_home: 'Home', nav_about: 'About', nav_skills: 'Skills', nav_projects: 'Projects',
-      nav_certificates: 'Certificates', nav_education: 'Education', nav_contact: 'Contact',
-      theme_dark: 'Dark mode', theme_light: 'Light mode', menu_btn: 'Menu',
-
-      hero_badge: 'Cooperative training at Shafra Games',
-      hero_greeting: "Hi, I'm Gena",
-      hero_role: 'Web Developer & Programmer',
-      hero_bio: 'Programming and Web Development diploma student in my final semester, currently completing my cooperative training and building practical projects in web development, programming, and game development.',
-      hero_btn_projects: 'View My Projects',
-      hero_btn_contact: 'Contact Me',
-      hero_img_alt: 'Illustration of a laptop displaying lines of code and brackets',
-      hero_img_caption: 'Web developer from Riyadh',
-
-      about_title: 'About Me',
-      about_p1: "  Programming and Web Development diploma student currently in my final semester and completing my cooperative training.",
-      about_p2: "I'm interested in web development, UI design, programming, and game development. I enjoy turning ideas into practical projects and continuously improving my technical skills through hands-on experience.",
-      quickfacts_aria: 'Quick facts',
-      quickfacts_title: 'Quick facts',
-      fact_specialty_label: 'Specialty',
-      fact_specialty_value: 'Programming & Web Development',
-      fact_training_label: 'Training at',
-      traits_title: 'Personal skills',
-      trait_1: 'Fast learner', trait_2: 'Time management', trait_3: 'Team player', trait_4: 'Initiative',
-
-      skills_title: 'Skills',
-      skills_subtitle: 'Technologies and tools I work with, grouped by area.',
-      skills_cat_web: 'Web Development', skills_cat_prog: 'Database',
-      skills_cat_game: 'Game Development', skills_cat_tools: 'Tools',
-
-      projects_title: 'Projects',
-      projects_subtitle: 'Websites and systems I designed and built during my studies and training.',
-      proj_view: 'View Project',
-
-      proj1_name: 'Usar',
-      proj1_desc: 'A web platform that brings home-based productive businesses together in one place, helping them manage products, inventory, orders, sales, and invoices.',
-      proj1_img_alt: 'Illustration of the Osra website interface: navigation bar, banner and cards for home-based businesses',
-      proj2_desc: "A web platform for rating and reviewing video games, where users share reviews and see each game's average rating.",
-      proj2_img_alt: 'Illustration of the Rategames website interface: a game controller and a review list with star ratings',
-      proj3_name: 'Library Management System',
-      proj3_desc: 'A web system for managing library books and records, built without a database.',
-      proj3_img_alt: 'Illustration of the library management website interface: book shelves and a data list',
-      proj4_name: 'Student Management System',
-      proj4_desc: 'A web system for managing student records with full CRUD operations — add, delete, and edit.',
-      proj4_img_alt: 'Illustration of a student records table with edit and delete buttons',
-
-      certificates_title: 'Certificates',
-      cert_view: 'View certificate',
-      cert1_name: 'Database Programming with PL/SQL', cert1_issuer: 'Oracle Academy',
-      cert2_name: 'IT Essentials', cert2_issuer: 'Cisco Networking Academy',
-      cert3_name: 'C# & Unity (4 courses)', cert3_issuer: 'Satr — Tuwaiq Academy',
-      cert4_name: 'Unity Robotics Simulation Camp', cert4_issuer: 'Google Developer Groups — Qassim',
-
-      education_title: 'Education',
-      edu_diploma: 'Diploma in Programming and Web Development',
-      edu_college: 'Digital Technical College, Riyadh',
-      gpa_label: 'GPA', gpa_of5: '/ 5',
-      gpa_aria: 'GPA 4.89 out of 5',
-      edu_status_label: 'Current status',
-      edu_status_value: 'Final semester — cooperative training at Shafra Games',
-
-      contact_title: "Let's work together",
-      contact_subtitle: 'Have a project or opportunity? Feel free to contact me.',
-      copy_email: 'Copy', copy_email_aria: 'Copy email address', copy_email_done: 'Email copied',
-
-      footer_rights: '©', footer_name: 'Gena Alotaibi', footer_top: 'Back to top'
-    },
+  /* ---------- Text ---------- */
+  const text = {
     ar: {
-      skip_link: 'تخطي إلى المحتوى',
-      brand_name: 'غنى العتيبي',
-      brand_aria: 'غنى العتيبي، الصفحة الرئيسية',
-      nav_home: 'الرئيسية', nav_about: 'نبذة', nav_skills: 'المهارات', nav_projects: 'المشاريع',
-      nav_certificates: 'الشهادات', nav_education: 'التعليم', nav_contact: 'تواصل',
-      theme_dark: 'الوضع الداكن', theme_light: 'الوضع الفاتح', menu_btn: 'القائمة',
+      title: 'غنى العتيبي | مطوّرة ويب وألعاب',
+      skip: 'تخطَّ إلى المحتوى', name: 'غنى العتيبي', theme: 'تبديل المظهر', menu: 'القائمة',
+      nav_experience: 'الخبرة', nav_games: 'الألعاب', nav_web: 'مواقع الويب', nav_skills: 'المهارات',
+      nav_education: 'التعليم', nav_contact: 'تواصل',
 
-      hero_badge: 'تدريب تعاوني في Shafra Games',
-      hero_greeting: 'مرحبًا، أنا غنى',
-      hero_role: 'مطورة ويب ومبرمجة',
-      hero_bio: 'طالبة دبلوم في تقنية البرمجة وتطوير الويب في آخر فصل دراسي لي، حاليًا أخوض تدريبي التعاوني وأبني مشاريع عملية في تطوير الويب والبرمجة وتطوير الألعاب.',
-      hero_btn_projects: 'استعرض مشاريعي',
-      hero_btn_contact: 'تواصل معي',
-      hero_img_alt: 'رسم توضيحي: لابتوب تظهر على شاشته أسطر من الكود وأقواس برمجة',
-      hero_img_caption: 'مطورة ويب من الرياض',
+      status: 'متاحة للعمل بدوام كامل — الرياض',
+      role: 'مطوّرة ويب وألعاب',
+      lede: 'أنهيت التدريب التعاوني في Shafra Games، حيث عملت على ألعاب Unity من الفكرة إلى النسخة القابلة للتشغيل على الجوال والكمبيوتر. قبلها بنيت مواقع ويب كاملة بـ PHP وMySQL وJavaScript. أبحث الآن عن وظيفة أطوّر فيها منتجات حقيقية ضمن فريق.',
+      cta_email: 'راسليني على البريد',
+      f_training: 'التدريب التعاوني', f_done: '— مكتمل', f_diploma: 'الدبلوم', f_diploma_v: 'البرمجة وتطوير الويب',
+      f_gpa: 'المعدل التراكمي', f_focus: 'أعمل على', f_focus_v: 'Unity و C# · الويب الكامل',
 
-      about_title: 'نبذة عني',
-      about_p1: ' طالبة دبلوم في تقنية البرمجة وتطوير الويب، حاليًا في آخر فصل دراسي وأتم تدريبي التعاوني.',
-      about_p2: 'أهتم بتطوير الويب وتصميم واجهات المستخدم والبرمجة وتطوير الألعاب. أستمتع بتحويل الأفكار إلى مشاريع عملية، وأطوّر مهاراتي التقنية باستمرار من خلال التجربة العملية.',
-      quickfacts_aria: 'معلومات سريعة',
-      quickfacts_title: 'معلومات سريعة',
-      fact_specialty_label: 'التخصص',
-      fact_specialty_value: 'تقنية البرمجة وتطوير الويب',
-      fact_training_label: 'جهة التدريب',
-      traits_title: 'المهارات الشخصية',
-      trait_1: 'سرعة التعلم', trait_2: 'إدارة الوقت', trait_3: 'العمل ضمن فريق', trait_4: 'المبادرة',
+      exp_title: 'الخبرة',
+      exp_role: 'متدرّبة تطوير ألعاب (تدريب تعاوني)', exp_place: 'الرياض',
+      exp_p1: 'طوّرت لعبة The Game Knows، لعبة رعب نفسي ثلاثية الأبعاد للجوال من 20 طابقًا، وهي اللعبة الفائزة في هاكاثون التدريب: صمّمت الطوابق وبرمجت ألغازها وأبوابها وأهدافها.',
+      exp_p2: 'جهّزت نماذج ثلاثية الأبعاد للجوال بـ Blender وMixamo، ومنها شخصية «الشاهد».',
+      exp_p3: 'حسّنت الأداء على الجوال، وأضفت دعم العربية والإنجليزية والأصوات، وأخرجت نسخًا لـ iOS وأندرويد وويندوز.',
+      exp_p4: 'عملت ضمن فريق على لعبة WICK: كل عضو على فرعه في Git، ثم ندمج التعديلات مع الفرع الرئيسي.',
 
-      skills_title: 'المهارات',
-      skills_subtitle: 'التقنيات والأدوات التي أعمل بها، مقسّمة حسب المجال.',
-      skills_cat_web: 'تطوير الويب', skills_cat_prog: 'قواعد البيانات',
-      skills_cat_game: 'تطوير الألعاب', skills_cat_tools: 'أدوات',
+      games_title: 'الألعاب', games_sub: 'لعبتان من Unity عملت عليهما خلال التدريب في Shafra Games.',
+      g_tgk: 'رعب نفسي ثلاثي الأبعاد بمنظور الشخص الأول للجوال. اللعبة تتذكّر ما يفعله اللاعب وتبني ألغازها عليه، عبر 20 طابقًا وثلاث نهايات.',
+      g_tgk_meta: 'الفائزة في الهاكاثون · iOS وأندرويد وويندوز',
+      g_twb: 'لعبة ثلاثية الأبعاد طوّرناها كفريق ضمن التدريب، بنسخة جاهزة للتشغيل على ويندوز.',
+      g_wick: 'لعبة مغامرات في عالم مرسوم يدويًا تحكمه الشموع. طوّرناها كفريق في Unity، وأعمل فيها على فرعي الخاص في Git وأدمج مع الفرع الرئيسي.',
+      g_runner: 'لعبة جري لا نهائي ثنائية الأبعاد: قفز فوق العوائق، خلفيات متحركة، ونقاط تزيد مع الوقت.',
+      g_team: 'مشروع فريق', g_solo: 'مشروع فردي',
+      alt_tgk: 'الشاشة الرئيسية للعبة The Game Knows',
+      alt_wick: 'الشاشة الرئيسية للعبة WICK',
 
-      projects_title: 'المشاريع',
-      projects_subtitle: 'مواقع وأنظمة صممتها وطورتها خلال دراستي وتدريبي.',
-      proj_view: 'زيارة الموقع',
+      web_title: 'مواقع الويب', web_sub: 'أنظمة ويب بنيتها خلال الدراسة، من الواجهة إلى قاعدة البيانات.',
+      w_usra_name: 'أُسَر',
+      w_usra: 'منصة تجمع الأسر المنتجة في مكان واحد: العميل يتصفح منتجات الأسر ويطلب منها، وكل أسرة لها لوحة تحكم تدير منها شغلها كاملًا.',
+      w_usra_f1: 'لوحة تحكم بإجمالي المبيعات والطلبات ورسم للمبيعات اليومية', w_usra_f2: 'إدارة المنتجات والمخزون مع تنبيه عند انخفاض الكمية',
+      w_usra_f3: 'سلة مشتريات للعملاء، وطلبات وفواتير تُحفظ في قاعدة البيانات', w_usra_f4: 'مساعد ذكي يقترح كميات الإنتاج ويتوقع الطلب', w_live: 'منشور على الإنترنت',
+      w_lib_name: 'نظام إدارة مكتبة',
+      w_lib: 'إضافة الكتب والبحث فيها وتبديل حالتها بين متاح ومُعار، مع عدّاد للإجمالي. يعمل في المتصفح بـ JavaScript فقط بدون قاعدة بيانات.',
+      w_rate: 'موقع لتقييم ألعاب الفيديو: يقرأ الزائر آراء اللاعبين قبل ما يجرب اللعبة، ويضيف مراجعته وتقييمه، ويُحسب متوسط التقييم مباشرة من قاعدة بيانات MySQL.',
+      w_rate_f1: 'صفحة رئيسية تعرض كل الألعاب مع متوسط تقييمها وعدد المراجعات', w_rate_f2: 'صفحة لكل لعبة فيها المراجعات السابقة ونموذج لإضافة مراجعة من 1 إلى 5 نجوم',
+      w_rate_f3: 'إضافة الألعاب وحذفها، وتصنيفات بألوان مميزة',
+      w_sms_name: 'نظام إدارة بيانات الطلاب',
+      w_sms: 'إضافة سجلات الطلاب وتعديلها وحذفها (CRUD) مع حفظها في قاعدة بيانات MySQL.',
+      visit: 'زيارة الموقع', code: 'الكود على GitHub',
+      alt_usra: 'لوحة تحكم الأسرة في موقع أُسَر', alt_lib: 'واجهة نظام إدارة المكتبة',
+      alt_rate: 'واجهة موقع Rategames', alt_sms: 'واجهة نظام إدارة بيانات الطلاب',
 
-      proj1_name: 'أُسَر',
-      proj1_desc: 'منصة ويب تجمع الأسر المنتجة في مكان واحد، وتساعدها على إدارة منتجاتها ومخزونها وطلباتها ومبيعاتها وفواتيرها.',
-      proj1_img_alt: 'رسم توضيحي لواجهة موقع أُسَر: شريط تنقل وبانر وبطاقات للأسر المنتجة',
-      proj2_desc: 'يمكن للمستخدمين مشاركة آرائهم والاطلاع على متوسط تقييم كل لعبة.',
-      proj2_img_alt: 'رسم توضيحي لواجهة موقع Rategames: يد ألعاب وقائمة مراجعات بنجوم التقييم',
-      proj3_name: 'نظام إدارة مكتبة',
-      proj3_desc: 'نظام ويب لإدارة كتب وسجلات المكتبة، مبني بدون قاعدة بيانات.',
-      proj3_img_alt: 'رسم توضيحي لواجهة موقع إدارة المكتبة: رفوف كتب وقائمة بيانات',
-      proj4_name: 'نظام إدارة بيانات الطلاب',
-      proj4_desc: 'نظام ويب لإدارة سجلات الطلاب، يتيح إضافة البيانات وتعديلها وحذفها.',
-      proj4_img_alt: 'رسم توضيحي لجدول بيانات الطلاب مع أزرار التعديل والحذف',
+      skills_title: 'المهارات', s_games: 'تطوير الألعاب', s_3d: 'النمذجة والتحريك', s_web: 'الويب',
+      s_db: 'قواعد البيانات', s_tools: 'الأدوات', s_lang: 'اللغات', s_lang_v: 'العربية (الأم)، الإنجليزية',
 
-      certificates_title: 'الشهادات',
-      cert_view: 'عرض الشهادة',
-      cert1_name: 'برمجة قواعد البيانات PL/SQL', cert1_issuer: 'أكاديمية Oracle',
-      cert2_name: 'أساسيات تقنية المعلومات', cert2_issuer: 'أكاديمية سيسكو للشبكات',
-      cert3_name: 'C# و Unity (4 دورات)', cert3_issuer: 'سطر — أكاديمية طويق',
-      cert4_name: 'معسكر محاكاة الروبوتات بـ Unity', cert4_issuer: 'Google Developer Groups — القصيم',
+      edu_title: 'التعليم', edu_degree: 'دبلوم البرمجة وتطوير الويب', edu_college: 'الكلية التقنية الرقمية للبنات، الرياض',
+      certs_title: 'الشهادات', view: 'عرض',
+      c_gdg: 'معسكر محاكاة الروبوتات في Unity', c_gdg_by: 'Google Developer Groups on Campus — القصيم',
+      c_satr: 'C# و Unity (4 دورات)', c_satr_by: 'سطر — أكاديمية طويق', c_cisco_by: 'أكاديمية سيسكو للشبكات',
 
-      education_title: 'التعليم',
-      edu_diploma: 'دبلوم تقنية البرمجة وتطوير الويب',
-      edu_college: 'الكلية التقنية الرقمية، الرياض',
-      gpa_label: 'المعدل التراكمي', gpa_of5: '/ 5',
-      gpa_aria: 'المعدل التراكمي 4.89 من 5',
-      edu_status_label: 'الحالة الحالية',
-      edu_status_value: 'الفصل الأخير — تدريب تعاوني في Shafra Games',
+      contact_title: 'تواصل معي', contact_sub: 'أبحث عن وظيفة في تطوير الألعاب أو الويب. يسعدني أن أسمع منك.',
+      copy: 'نسخ البريد', copied: 'تم نسخ البريد', top: 'العودة للأعلى'
+    },
+    en: {
+      title: 'Gena Alotaibi | Web & Game Developer',
+      skip: 'Skip to content', name: 'Gena Alotaibi', theme: 'Toggle theme', menu: 'Menu',
+      nav_experience: 'Experience', nav_games: 'Games', nav_web: 'Web', nav_skills: 'Skills',
+      nav_education: 'Education', nav_contact: 'Contact',
 
-      contact_title: 'لنعمل معًا',
-      contact_subtitle: 'عندك مشروع أو فرصة عمل؟ لا تتردد بالتواصل معي.',
-      copy_email: 'نسخ', copy_email_aria: 'نسخ البريد الإلكتروني', copy_email_done: 'تم نسخ البريد',
+      status: 'Open to full-time roles — Riyadh',
+      role: 'Web & Game Developer',
+      lede: 'I completed my cooperative training at Shafra Games, where I worked on Unity games from first idea to playable builds for mobile and PC. Before that I built full web applications with PHP, MySQL and JavaScript. I’m now looking for a role where I can build real products with a team.',
+      cta_email: 'Email me',
+      f_training: 'Cooperative training', f_done: '— completed', f_diploma: 'Diploma', f_diploma_v: 'Programming & Web Development',
+      f_gpa: 'GPA', f_focus: 'Working with', f_focus_v: 'Unity & C# · Full-stack web',
 
-      footer_rights: '©', footer_name: 'غنى العتيبي', footer_top: 'العودة للأعلى'
+      exp_title: 'Experience',
+      exp_role: 'Game Development Trainee (co-op)', exp_place: 'Riyadh',
+      exp_p1: 'Developed The Game Knows, a 20-floor 3D psychological horror game for mobile and the winning game of the training hackathon. Designed the floors and programmed their puzzles, doors and objectives.',
+      exp_p2: 'Prepared mobile-ready 3D models in Blender and Mixamo, including the main character, “The Witness”.',
+      exp_p3: 'Optimised mobile performance, added Arabic/English support and audio, and shipped iOS, Android and Windows builds.',
+      exp_p4: 'Worked in a team on WICK: each member on their own Git branch, merging changes into main.',
+
+      games_title: 'Games', games_sub: 'Two Unity games I worked on during my training at Shafra Games.',
+      g_tgk: 'First-person 3D psychological horror for mobile. The game remembers what the player does and builds its puzzles around it, across 20 floors and three endings.',
+      g_tgk_meta: 'Hackathon winner · iOS, Android, Windows',
+      g_twb: 'A 3D game we built as a team during training, with a playable Windows build.',
+      g_wick: 'An adventure set in a hand-drawn world ruled by candles. Built as a team in Unity; I work on my own Git branch and merge into main.',
+      g_runner: 'A 2D endless runner: jump over obstacles, scrolling backgrounds, and a score that grows over time.',
+      g_team: 'Team project', g_solo: 'Solo project',
+      alt_tgk: 'Main menu of The Game Knows',
+      alt_wick: 'Main menu of WICK',
+
+      web_title: 'Web projects', web_sub: 'Web systems I built during my studies, from interface to database.',
+      w_usra_name: 'Usra',
+      w_usra: 'A marketplace for home-based businesses: customers browse and order their products, and each business runs everything from its own dashboard.',
+      w_usra_f1: 'Dashboard with total sales, orders and a daily sales chart', w_usra_f2: 'Product and inventory management with low-stock alerts',
+      w_usra_f3: 'Customer cart, with orders and invoices stored in the database', w_usra_f4: 'Smart assistant that suggests production quantities and forecasts demand', w_live: 'Live online',
+      w_lib_name: 'Library Management System',
+      w_lib: 'Add, search and delete books and switch them between available and borrowed, with live totals. Runs in the browser with plain JavaScript and no database.',
+      w_rate: 'A video game review site: visitors read what players think before trying a game, post their own review and rating, and the average updates straight from MySQL.',
+      w_rate_f1: 'Home page listing every game with its average rating and review count', w_rate_f2: 'A page per game with past reviews and a 1–5 star review form',
+      w_rate_f3: 'Add and delete games, with colour-coded categories',
+      w_sms_name: 'Student Management System',
+      w_sms: 'Create, edit and delete student records (CRUD), stored in a MySQL database.',
+      visit: 'Visit site', code: 'Code on GitHub',
+      alt_usra: 'Business dashboard in the Usra platform', alt_lib: 'Library Management System interface',
+      alt_rate: 'Rategames interface', alt_sms: 'Student Management System interface',
+
+      skills_title: 'Skills', s_games: 'Game development', s_3d: 'Modelling & animation', s_web: 'Web',
+      s_db: 'Databases', s_tools: 'Tools', s_lang: 'Languages', s_lang_v: 'Arabic (native), English',
+
+      edu_title: 'Education', edu_degree: 'Diploma in Programming & Web Development', edu_college: 'Digital Technical College for Girls, Riyadh',
+      certs_title: 'Certificates', view: 'View',
+      c_gdg: 'Unity Robotics Simulation Camp', c_gdg_by: 'Google Developer Groups on Campus — Qassim',
+      c_satr: 'C# & Unity (4 courses)', c_satr_by: 'Satr — Tuwaiq Academy', c_cisco_by: 'Cisco Networking Academy',
+
+      contact_title: 'Get in touch', contact_sub: 'I’m looking for a game or web development role. I’d be glad to hear from you.',
+      copy: 'Copy email', copied: 'Email copied', top: 'Back to top'
     }
   };
 
-  /* ---------- 2) Apply language ---------- */
+  /* ---------- Language ---------- */
   const langBtn = $('#langToggle');
-  const langLabel = $('#langLabel');
-
-  function applyLanguage(lang) {
-    const dict = translations[lang];
-    html.lang = lang;
-    html.dir = lang === 'ar' ? 'rtl' : 'ltr';
-    html.dataset.lang = lang;
-
-    $$('[data-i18n]').forEach(el => {
-      const key = el.dataset.i18n;
-      if (dict[key] !== undefined) el.textContent = dict[key];
-    });
-    $$('[data-i18n-alt]').forEach(el => {
-      const key = el.dataset.i18nAlt;
-      if (dict[key] !== undefined) el.setAttribute('alt', dict[key]);
-    });
-    $$('[data-i18n-aria]').forEach(el => {
-      const key = el.dataset.i18nAria;
-      if (dict[key] !== undefined) el.setAttribute('aria-label', dict[key]);
-    });
-
-    // theme label keeps reflecting current theme after language switch
-    paintThemeLabel();
-    langLabel.textContent = lang === 'ar' ? 'English' : 'العربية';
-    document.title = lang === 'ar' ? 'غنى العتيبي | مطورة ويب' : 'Gena Alotaibi | Web Developer';
-    storeSet('lang', lang);
+  function setLang(lang) {
+    const t = text[lang];
+    root.lang = lang;
+    root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    root.dataset.lang = lang;
+    $$('[data-i18n]').forEach(el => { const v = t[el.dataset.i18n]; if (v !== undefined) el.textContent = v; });
+    $$('[data-i18n-alt]').forEach(el => { const v = t[el.dataset.i18nAlt]; if (v !== undefined) el.alt = v; });
+    document.title = t.title;
+    langBtn.textContent = lang === 'ar' ? 'English' : 'العربية';
+    langBtn.lang = lang === 'ar' ? 'en' : 'ar';
+    store.set('lang', lang);
   }
+  langBtn.addEventListener('click', () => setLang(root.dataset.lang === 'ar' ? 'en' : 'ar'));
+  const saved = store.get('lang');
+  setLang(saved === 'en' || saved === 'ar' ? saved : ((navigator.language || '').toLowerCase().startsWith('ar') ? 'ar' : 'en'));
 
-  langBtn.addEventListener('click', () => {
-    const next = html.dataset.lang === 'ar' ? 'en' : 'ar';
-    applyLanguage(next);
-  });
-
-  /* ---------- 3) Theme (dark / light) ---------- */
+  /* ---------- Theme ---------- */
   const themeBtn = $('#themeToggle');
-  const themeLabel = $('#themeLabel');
-  const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
-
-  const currentTheme = () => html.dataset.theme || (darkQuery.matches ? 'dark' : 'light');
-  function paintThemeLabel() {
-    const lang = html.dataset.lang || 'en';
-    themeLabel.textContent = currentTheme() === 'dark' ? translations[lang].theme_light : translations[lang].theme_dark;
-  }
-
-  const savedTheme = storeGet('theme');
-  if (savedTheme === 'light' || savedTheme === 'dark') html.dataset.theme = savedTheme;
-
+  const dark = window.matchMedia('(prefers-color-scheme: dark)');
+  const isDark = () => (root.dataset.theme || (dark.matches ? 'dark' : 'light')) === 'dark';
+  const paintTheme = () => themeBtn.setAttribute('aria-pressed', String(isDark()));
   themeBtn.addEventListener('click', () => {
-    const next = currentTheme() === 'dark' ? 'light' : 'dark';
-    html.dataset.theme = next;
-    storeSet('theme', next);
-    paintThemeLabel();
+    const next = isDark() ? 'light' : 'dark';
+    root.dataset.theme = next;
+    store.set('theme', next);
+    paintTheme();
   });
-  darkQuery.addEventListener('change', paintThemeLabel);
+  dark.addEventListener('change', paintTheme);
+  paintTheme();
 
-  /* ---------- 4) Init language (saved > browser > default en) ---------- */
-  const savedLang = storeGet('lang');
-  const browserLang = (navigator.language || '').toLowerCase().startsWith('ar') ? 'ar' : 'en';
-  applyLanguage(savedLang === 'ar' || savedLang === 'en' ? savedLang : browserLang);
-
-  /* ---------- 5) Mobile menu ---------- */
+  /* ---------- Mobile menu ---------- */
   const menuBtn = $('#menuToggle');
-  const nav = $('#mainNav');
-  const setMenu = open => {
-    nav.classList.toggle('open', open);
-    menuBtn.setAttribute('aria-expanded', String(open));
-  };
+  const nav = $('#nav');
+  const setMenu = open => { nav.classList.toggle('open', open); menuBtn.setAttribute('aria-expanded', String(open)); };
   menuBtn.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
   nav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
-  /* ---------- 6) Header shadow on scroll ---------- */
-  const header = $('.site-header');
-  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
-
-  /* ---------- 7) Scrollspy ---------- */
-  const navLinks = $$('.main-nav a');
+  /* ---------- Current section in nav ---------- */
+  const links = $$('#nav a');
   const spy = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      navLinks.forEach(a => a.setAttribute('aria-current', a.hash === '#' + entry.target.id ? 'location' : 'false'));
+    entries.forEach(en => {
+      if (!en.isIntersecting) return;
+      links.forEach(a => a.setAttribute('aria-current', a.hash === '#' + en.target.id ? 'true' : 'false'));
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
-  $$('main > section[id]').forEach(section => spy.observe(section));
+  $$('main > section[id]').forEach(s => spy.observe(s));
 
-  /* ---------- 8) GPA gauge animation ---------- */
-  const GPA = 4.89, GPA_MAX = 5, CIRC = 2 * Math.PI * 54;
-  const gaugeArc = $('#gaugeArc');
-  const gaugeNum = $('#gaugeNum');
-  const setGauge = progress => {
-    gaugeArc.style.strokeDashoffset = CIRC * (1 - (GPA / GPA_MAX) * progress);
-    gaugeNum.textContent = (GPA * progress).toFixed(2);
-  };
-  if (!reduceMotion) {
-    setGauge(0);
-    new IntersectionObserver((entries, observer) => {
-      if (!entries[0].isIntersecting) return;
-      observer.disconnect();
-      const start = performance.now(), duration = 1200;
-      const step = now => {
-        const t = Math.min((now - start) / duration, 1);
-        setGauge(1 - Math.pow(1 - t, 3));
-        if (t < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    }, { threshold: 0.6 }).observe($('.gauge'));
-  } else {
-    setGauge(1);
-  }
-
-  /* ---------- 10) Footer year ---------- */
-  const year = $('#year');
-  year.textContent = new Date().getFullYear();
-  year.dateTime = String(new Date().getFullYear());
-
-  /* ---------- 11) Scroll progress bar ---------- */
-  const progressBar = $('#scrollProgressBar');
-  const paintProgress = () => {
-    const doc = document.documentElement;
-    const scrollable = doc.scrollHeight - doc.clientHeight;
-    const ratio = scrollable > 0 ? window.scrollY / scrollable : 0;
-    progressBar.style.transform = `scaleX(${Math.min(1, Math.max(0, ratio))})`;
-  };
-  window.addEventListener('scroll', paintProgress, { passive: true });
-  window.addEventListener('resize', paintProgress);
-  paintProgress();
-
-  /* ---------- 12) Reveal-on-scroll for cards and section heads ---------- */
-  if (!reduceMotion) {
-    const revealGroups = $$('.skills-grid, .project-grid, .cert-grid');
-    revealGroups.forEach(group => {
-      $$(':scope > *', group).forEach((el, i) => {
-        el.classList.add('reveal');
-        el.style.transitionDelay = `${Math.min(i, 5) * 70}ms`;
-      });
-    });
-    $$('.section-head, .about-grid > *, .edu-grid > *').forEach(el => el.classList.add('reveal'));
-
-    const revealObserver = new IntersectionObserver((entries, observer) => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add('is-visible');
-        observer.unobserve(entry.target);
-      });
-    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
-    $$('.reveal').forEach(el => revealObserver.observe(el));
-  }
-
-  /* ---------- 13) Card spotlight (follows pointer) ---------- */
-  const spotlightHosts = $$('.skill-card, .cert-card, .panel');
-  const pointerFine = window.matchMedia('(pointer: fine)').matches;
-  if (pointerFine) {
-    spotlightHosts.forEach(card => {
-      card.addEventListener('mousemove', e => {
-        const rect = card.getBoundingClientRect();
-        card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
-        card.style.setProperty('--my', `${e.clientY - rect.top}px`);
-      });
-    });
-  }
-
-  /* ---------- 14) Hero avatar tilt (desktop only, follows pointer) ---------- */
-  const frame = $('.frame');
-  const frameInner = $('.frame-inner');
-  if (frame && frameInner && pointerFine && !reduceMotion) {
-    frame.addEventListener('mousemove', e => {
-      const rect = frame.getBoundingClientRect();
-      const px = (e.clientX - rect.left) / rect.width - 0.5;
-      const py = (e.clientY - rect.top) / rect.height - 0.5;
-      frameInner.style.transform = `perspective(800px) rotateY(${px * 8}deg) rotateX(${py * -8}deg)`;
-    });
-    frame.addEventListener('mouseleave', () => { frameInner.style.transform = ''; });
-  }
-
-  /* ---------- 15) Button ripple on click ---------- */
-  document.addEventListener('click', e => {
-    const btn = e.target.closest('.btn');
-    if (!btn) return;
-    const rect = btn.getBoundingClientRect();
-    const size = Math.max(rect.width, rect.height) * 1.4;
-    const ripple = document.createElement('span');
-    ripple.className = 'ripple';
-    ripple.style.width = ripple.style.height = `${size}px`;
-    ripple.style.left = `${e.clientX - rect.left - size / 2}px`;
-    ripple.style.top = `${e.clientY - rect.top - size / 2}px`;
-    btn.appendChild(ripple);
-    ripple.addEventListener('animationend', () => ripple.remove());
+  /* ---------- Screenshots: game title card until an image exists; hide missing web shots ---------- */
+  $$('.shot img').forEach(img => {
+    const fig = img.closest('.shot');
+    const fail = () => {
+      if (fig.classList.contains('shot-game')) fig.classList.add('is-empty');
+      else fig.hidden = true;
+    };
+    const ok = () => { fig.hidden = false; fig.classList.remove('is-empty'); };
+    if (img.complete && img.naturalWidth === 0 && img.currentSrc) fail();
+    img.addEventListener('error', fail);
+    img.addEventListener('load', ok);
   });
 
-  /* ---------- 16) Toast helper ---------- */
-  const toastEl = $('#toast');
-  let toastTimer = null;
-  function showToast(message) {
-    clearTimeout(toastTimer);
-    toastEl.textContent = message;
-    toastEl.hidden = false;
-    requestAnimationFrame(() => toastEl.classList.add('show'));
-    toastTimer = setTimeout(() => {
-      toastEl.classList.remove('show');
-      setTimeout(() => { toastEl.hidden = true; }, 220);
-    }, 2200);
-  }
-
-  /* ---------- 17) Copy email ---------- */
-  const copyBtn = $('#copyEmailBtn');
-  const EMAIL = 'Genaaldajani@gmail.com';
-  copyBtn.addEventListener('click', async () => {
-    const lang = html.dataset.lang || 'en';
-    try {
-      await navigator.clipboard.writeText(EMAIL);
-      showToast(translations[lang].copy_email_done);
-    } catch {
-      showToast(EMAIL);
-    }
+  /* ---------- Copy email ---------- */
+  const toast = $('#toast');
+  let timer;
+  const showToast = msg => {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(() => toast.classList.remove('show'), 2000);
+  };
+  $('#copyEmail').addEventListener('click', async () => {
+    const email = 'Genaaldajani@gmail.com';
+    try { await navigator.clipboard.writeText(email); showToast(text[root.dataset.lang].copied); }
+    catch { showToast(email); }
   });
+
+  $('#year').textContent = new Date().getFullYear();
 })();
