@@ -39,6 +39,8 @@
     trophy: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4ZM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>',
     clock: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
     live: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>',
+    download: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>',
+    linkedin: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11Z"/></svg>',
     pin: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>'
   };
 
@@ -116,6 +118,7 @@
           <h3 class="card-title">${esc(L(p.name))}</h3>
           <p class="card-short">${esc(L(p.short))}</p>
           ${role}
+          ${p.highlights.length ? `<ul class="card-feats">${p.highlights.slice(0, p.featured ? 3 : 2).map(h => `<li>${esc(L(h))}</li>`).join('')}</ul>` : ''}
           <ul class="tags">${p.stack.map(s => `<li>${esc(s)}</li>`).join('')}</ul>
           <div class="card-foot">
             <button type="button" class="btn btn-ghost" data-open="${p.id}">${esc(T('details'))}</button>
@@ -147,6 +150,8 @@
   function renderContact() {
     const m = $('#mailLink'); m.href = 'mailto:' + S.person.email; $('#mailText').textContent = S.person.email;
     const g = $('#ghLink'); g.href = S.person.github; $('#ghText').textContent = S.person.githubLabel;
+    $('#liLink').href = S.person.linkedin;
+    $$('[data-cv]').forEach(a => { a.href = S.person.cv; a.setAttribute('aria-label', T('cvAria')); });
     $('#year').textContent = new Date().getFullYear();
   }
 
@@ -281,9 +286,11 @@
           <p class="card-short">${esc(L(p.short))}</p>
         </div>
         <div class="m-grid">
-          <div class="m-main" style="display:grid;gap:1.5rem">
+          <div class="m-main">
+            ${p.problem ? `<div><p class="m-label">${esc(T('problem'))}</p><p>${esc(L(p.problem))}</p></div>` : ''}
             ${section(T('myRole'), p.role)}
             ${section(T('highlights'), p.highlights)}
+            ${section(T('tech'), p.tech || [])}
           </div>
           <div class="m-side">
             <div><p class="m-label">${esc(T('stack'))}</p><ul class="tags">${p.stack.map(s => `<li>${esc(s)}</li>`).join('')}</ul></div>
@@ -428,7 +435,7 @@
     let W = 0, H = 0, dpr = 1, pts = [], running = false, visible = true, t = 0;
     const tilt = { x: 0, y: 0, tx: 0, ty: 0 };
     const mouse = { x: -9999, y: -9999, active: false };
-    const labels = ['Unity', 'C#', 'PHP', 'MySQL'];
+    const labels = ['PHP', 'MySQL', 'JavaScript', 'Unity'];
 
     function build() {
       const n = innerWidth < 768 ? 520 : 900, ga = Math.PI * (3 - Math.sqrt(5));

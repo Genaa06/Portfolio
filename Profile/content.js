@@ -7,20 +7,23 @@ window.SITE = {
   person: {
     email: 'Genaaldajani@gmail.com',
     github: 'https://github.com/Genaa06',
-    githubLabel: 'github.com/Genaa06'
+    githubLabel: 'github.com/Genaa06',
+    linkedin: 'https://www.linkedin.com/in/ghina-alotaibi-270059402',
+    linkedinLabel: 'linkedin.com/in/ghina-alotaibi-270059402',
+    cv: 'CV-Ghina-Alotaibi-EN.pdf'
   },
 
   ui: {
     ar: {
-      title: 'غنى العتيبي — مطوّرة برمجيات وألعاب',
+      title: 'غنى العتيبي — مطوّرة ويب',
       skip: 'تخطَّ إلى المحتوى',
       nav: { about: 'نبذة', experience: 'الخبرة', work: 'الأعمال', skills: 'المهارات', education: 'التعليم', contact: 'تواصل' },
       menu: 'القائمة', close: 'إغلاق', langSwitch: 'English',
       status: 'متاحة لفرص عمل جديدة',
       fullName: 'غنى العتيبي',
-      role: 'مطوّرة برمجيات وألعاب',
-      tagline: 'أحوّل الأفكار إلى أنظمة ويب تعمل وعوالم يمكن اللعب فيها.',
-      ctaWork: 'استكشف أعمالي', ctaContact: 'تواصل معي',
+      role: 'مطوّرة ويب',
+      tagline: 'أبني تطبيقات ويب متكاملة من الواجهة إلى قاعدة البيانات، مع خبرة في تطوير الألعاب بمحرك Unity.',
+      ctaWork: 'استكشف أعمالي', ctaContact: 'تواصل معي', cv: 'السيرة الذاتية (EN)', cvAria: 'تحميل السيرة الذاتية بالإنجليزية، ملف PDF',
       heroFacts: [
         { k: 'التدريب التعاوني', v: 'Shafra Games' },
         { k: 'المعدل التراكمي', v: '4.89 / 5' },
@@ -30,15 +33,15 @@ window.SITE = {
       coreLabel: 'مجسّم تفاعلي: كرة من النقاط تدور حولها أدواتي الأساسية',
 
       aboutTitle: 'نبذة عني',
-      aboutLead: 'مطوّرة برمجيات متخصصة في تطوير الويب والألعاب، أركّز على بناء أنظمة عملية وتجارب رقمية متكاملة.',
+      aboutLead: 'مطوّرة ويب أركّز على بناء أنظمة عملية مرتبطة بقواعد البيانات، بواجهات واضحة تعمل على كل الشاشات.',
       aboutBody: [
         'حاصلة على تأهيل في البرمجة وتطوير الويب من الكلية التقنية الرقمية للبنات بالرياض، ولديّ خبرة في تطوير أنظمة الويب باستخدام PHP وMySQL وJavaScript وبناء واجهات متجاوبة.',
-        'أكملت التدريب التعاوني في شركة شفرة للألعاب، حيث عملت على تطوير ألعاب باستخدام Unity وC#، شملت لعبة جوال طوّرتها بشكل فردي، ومراحل ضمن مشروع جماعي.',
-        'أسعى إلى الانضمام إلى بيئة عمل احترافية أسهم فيها بمهاراتي التقنية وأواصل تطويرها.'
+        'أكملت التدريب التعاوني في شركة شفرة للألعاب، وشاركت فيه في تطوير منصة ويب منشورة وأنظمة مرتبطة بقواعد البيانات، إلى جانب تطوير ألعاب بمحرك Unity ولغة C#.',
+        'أسعى إلى الانضمام إلى فريق تطوير ويب احترافي أسهم فيه بمهاراتي التقنية وأواصل تطويرها.'
       ],
       aboutFacts: [
-        { k: 'أعمل على', v: 'تطوير الويب · تطوير الألعاب' },
-        { k: 'أدواتي الأساسية', v: 'Unity · C# · PHP · MySQL · JavaScript' },
+        { k: 'التخصص', v: 'تطوير الويب، مع خبرة في تطوير الألعاب' },
+        { k: 'أدواتي الأساسية', v: 'PHP · MySQL · JavaScript · HTML · CSS' },
         { k: 'اللغات', v: 'العربية · الإنجليزية' }
       ],
 
@@ -50,10 +53,10 @@ window.SITE = {
       toolsTitle: 'الأدوات',
 
       workTitle: 'أعمال مختارة',
-      workIntro: 'ألعاب وأنظمة ويب بنيتها في التدريب والدراسة. اضغط على أي مشروع لتفاصيله.',
+      workIntro: 'أنظمة ويب بنيتها في التدريب والدراسة، إلى جانب ألعاب طوّرتها بمحرك Unity. اضغط على أي مشروع لتفاصيله.',
       filters: { all: 'الكل', game: 'ألعاب', web: 'ويب' },
       details: 'التفاصيل', live: 'زيارة الموقع', code: 'الكود', noLinks: 'الكود خاص بجهة التدريب',
-      type: 'النوع', myRole: 'دوري', highlights: 'أبرز ما فيه', stack: 'التقنيات', statusLabel: 'الحالة',
+      type: 'النوع', myRole: 'دوري', highlights: 'أبرز المزايا', stack: 'التقنيات', statusLabel: 'الحالة', problem: 'المشكلة التي يحلها', tech: 'تفاصيل تقنية', overview: 'نظرة عامة',
       prev: 'المشروع السابق', next: 'المشروع التالي',
 
       skillsTitle: 'المهارات التقنية',
@@ -70,21 +73,21 @@ window.SITE = {
 
       contactTitle: 'عندك فرصة أو مشروع؟',
       contactBody: 'يسعدني التواصل مع الشركات وفرق التطوير بخصوص الوظائف والتعاون في الويب أو الألعاب.',
-      copy: 'نسخ البريد', copied: 'تم نسخ البريد', copyFail: 'انسخ البريد يدويًا',
+      copy: 'نسخ البريد', copied: 'تم نسخ البريد', copyFail: 'انسخ البريد يدويًا', cvLong: 'تحميل السيرة الذاتية (EN)',
       location: 'الرياض، المملكة العربية السعودية',
       top: 'العودة للأعلى',
       footerNote: 'صُمّم وبُني يدويًا بـ HTML وCSS وJavaScript.'
     },
     en: {
-      title: 'Ghina Alotaibi — Software & Game Developer',
+      title: 'Ghina Alotaibi — Web Developer',
       skip: 'Skip to content',
       nav: { about: 'About', experience: 'Experience', work: 'Work', skills: 'Skills', education: 'Education', contact: 'Contact' },
       menu: 'Menu', close: 'Close', langSwitch: 'العربية',
       status: 'Open to new opportunities',
       fullName: 'Ghina Alotaibi',
-      role: 'Software & Game Developer',
-      tagline: 'Turning ideas into working web systems and worlds you can play.',
-      ctaWork: 'Explore my work', ctaContact: 'Get in touch',
+      role: 'Web Developer',
+      tagline: 'I build complete web applications, from the interface to the database, with hands-on game development experience in Unity.',
+      ctaWork: 'Explore my work', ctaContact: 'Get in touch', cv: 'Download CV', cvAria: 'Download CV in English, PDF',
       heroFacts: [
         { k: 'Co-op training', v: 'Shafra Games' },
         { k: 'GPA', v: '4.89 / 5' },
@@ -94,15 +97,15 @@ window.SITE = {
       coreLabel: 'Interactive object: a point sphere with my core tools orbiting it',
 
       aboutTitle: 'About',
-      aboutLead: 'A software developer focused on web and game development, building practical systems and complete digital experiences.',
+      aboutLead: 'A web developer focused on practical, database-driven systems with clear interfaces that work on every screen.',
       aboutBody: [
         'I studied Programming and Web Development at the Digital Technical College for Girls in Riyadh, with experience developing web systems in PHP, MySQL and JavaScript and building responsive interfaces.',
-        'I completed my cooperative training at Shafra Games, developing games in Unity and C#, including a mobile game I built independently and levels for a team project.',
-        'I am seeking to join a professional environment where I can contribute my technical skills and continue to develop them.'
+        'I completed my cooperative training at Shafra Games, where I contributed to a live web platform and database-driven systems, alongside game development in Unity and C#.',
+        'I am seeking to join a professional web development team where I can contribute my technical skills and continue to develop them.'
       ],
       aboutFacts: [
-        { k: 'I work on', v: 'Web development · Game development' },
-        { k: 'Core tools', v: 'Unity · C# · PHP · MySQL · JavaScript' },
+        { k: 'Focus', v: 'Web development, with game development experience' },
+        { k: 'Core tools', v: 'PHP · MySQL · JavaScript · HTML · CSS' },
         { k: 'Languages', v: 'Arabic · English' }
       ],
 
@@ -114,10 +117,10 @@ window.SITE = {
       toolsTitle: 'Tools',
 
       workTitle: 'Selected work',
-      workIntro: 'Games and web systems I built during training and study. Open any project for the details.',
+      workIntro: 'Web systems I built during training and study, alongside games developed in Unity. Open any project for the details.',
       filters: { all: 'All', game: 'Games', web: 'Web' },
       details: 'Details', live: 'Visit site', code: 'Code', noLinks: 'Code belongs to the training company',
-      type: 'Type', myRole: 'My role', highlights: 'Highlights', stack: 'Stack', statusLabel: 'Status',
+      type: 'Type', myRole: 'My role', highlights: 'Key features', stack: 'Stack', statusLabel: 'Status', problem: 'The problem', tech: 'Technical details', overview: 'Overview',
       prev: 'Previous project', next: 'Next project',
 
       skillsTitle: 'Skills',
@@ -134,7 +137,7 @@ window.SITE = {
 
       contactTitle: 'Have a role or a project in mind?',
       contactBody: 'I’d be glad to hear from companies and teams about roles and collaboration in web or game development.',
-      copy: 'Copy email', copied: 'Email copied', copyFail: 'Copy the email manually',
+      copy: 'Copy email', copied: 'Email copied', copyFail: 'Copy the email manually', cvLong: 'Download CV (PDF)',
       location: 'Riyadh, Saudi Arabia',
       top: 'Back to top',
       footerNote: 'Designed and hand-built with HTML, CSS and JavaScript.'
@@ -143,75 +146,61 @@ window.SITE = {
 
   experience: {
     company: { ar: 'شفرة للألعاب (Shafra Games)', en: 'Shafra Games' },
-    title: { ar: 'متدرّبة تطوير ألعاب — تدريب تعاوني', en: 'Game Development Trainee — Cooperative Training' },
+    title: { ar: 'متدرّبة تطوير مواقع ويب وألعاب — تدريب تعاوني', en: 'Web and Game Development Trainee — Cooperative Training' },
     dept: { ar: 'قسم تطوير الألعاب', en: 'Game Development Department' },
     mode: { ar: 'عن بُعد وحضوري', en: 'Remote & on-site' },
     start: '2026-09-01',
     end: '2026-11-30',
     summary: {
-      ar: 'عملت ضمن قسم تطوير الألعاب على ألعاب Unity فردية وجماعية، وبدأت التدريب بتطوير مواقع ويب وقواعد بيانات.',
-      en: 'I worked in the game development department on solo and team Unity games, after starting the training on web systems and databases.'
+      ar: 'طوّرت تطبيقات ويب مرتبطة بقواعد البيانات، منها منصة منشورة على الإنترنت، ثم عملت على ألعاب Unity فردية وجماعية.',
+      en: 'I developed database-driven web applications, including a live platform, then worked on solo and team Unity games.'
     },
     highlight: { ar: 'المركز الثالث في هاكاثون الشركة الداخلي', en: '3rd place in the company’s internal hackathon' },
     responsibilities: [
-      { ar: 'تطوير ألعاب بـ Unity وC#: الأنظمة والمراحل والواجهات.', en: 'Developed games in Unity and C#: systems, levels and UI.' },
-      { ar: 'تجهيز لعبة للجوال وتحسين أدائها وبناء نسخة Android.', en: 'Prepared a game for mobile, optimised it and built for Android.' },
-      { ar: 'العمل ضمن فريق عبر GitHub، واختبار العمل وإصلاح الأخطاء.', en: 'Worked in a team through GitHub, testing work and fixing bugs.' },
-      { ar: 'تطوير أنظمة ويب بـ PHP وMySQL.', en: 'Built web systems with PHP and MySQL.' }
+      { ar: 'تطوير تطبيقات ويب مرتبطة بقواعد بيانات MySQL باستخدام PHP وJavaScript ونشرها.', en: 'Developed and deployed database-driven web applications with PHP, MySQL and JavaScript.' },
+      { ar: 'العمل ضمن فرق التطوير باستخدام Git وGitHub: الفروع والدمج وحل التعارضات.', en: 'Collaborated in teams using Git and GitHub: branching, merging and resolving conflicts.' },
+      { ar: 'تطوير ألعاب ثنائية وثلاثية الأبعاد بمحرك Unity ولغة C# لأجهزة Android وWindows.', en: 'Developed 2D and 3D games in Unity and C# for Android and Windows.' },
+      { ar: 'اختبار الأعمال وإصلاح الأخطاء قبل التسليم، وإعداد تقارير أسبوعية.', en: 'Tested work, fixed bugs before delivery and prepared weekly progress reports.' }
     ],
-    tools: ['Unity 6', 'C#', 'Visual Studio', 'Blender', 'Meshy', 'Mixamo', 'Android Studio', 'GitHub Desktop', 'PHP', 'MySQL']
+    tools: ['PHP', 'MySQL', 'JavaScript', 'XAMPP', 'GitHub', 'Unity 6', 'C#', 'Visual Studio', 'Blender', 'Android Studio']
   },
 
-  /* featured: true → large split card.  kind: 'game' | 'web' */
+  /* featured: true → large split card.  kind: 'web' | 'game'
+     problem / tech are optional and show in the details dialog. */
   projects: [
     {
-      id: 'the-game-knows', kind: 'game', featured: true,
-      name: { ar: 'The Game Knows', en: 'The Game Knows' },
-      image: 'assets/games/the-game-knows.webp', imageW: 1268, imageH: 521,
-      alt: { ar: 'القائمة الرئيسية للعبة The Game Knows', en: 'Main menu of The Game Knows' },
-      type: { ar: 'لعبة جوال ثلاثية الأبعاد · مشروع فردي', en: '3D mobile game · Solo project' },
-      badge: { ar: 'المركز الثالث في الهاكاثون', en: '3rd place, hackathon' }, badgeIcon: 'trophy',
-      short: {
-        ar: 'لعبة رعب نفسي وألغاز من 20 طابقًا داخل منشأة غامضة. اللعبة تتذكّر ما يفعله اللاعب وتحدد نهايته من بين ثلاث نهايات.',
-        en: 'A psychological horror puzzle game across 20 floors of a mysterious facility. It remembers what the player does and picks one of three endings.'
-      },
-      role: [
-        { ar: 'صمّمت اللعبة وطوّرتها كاملة وحدي في Unity.', en: 'Designed and built the whole game solo in Unity.' },
-        { ar: 'عشرون طابقًا تُبنى برمجيًا، وثلاث نهايات، ونظام حفظ مع نسخة احتياطية.', en: 'Twenty floors generated in code, three endings, and a save system with a backup.' },
-        { ar: 'بعد الهاكاثون: أضفت الإنجليزية والإعلانات والتحكم باللمس، وجهّزتها للجوال.', en: 'After the hackathon: added English, ads and touch controls, and prepared it for mobile.' },
-        { ar: 'بنيت نسختي Windows وAndroid، وسلّمت ملف APK جاهزًا للنشر بعد فحصه في Android Studio.', en: 'Built Windows and Android versions and handed over a publish-ready APK checked in Android Studio.' }
-      ],
-      highlights: [
-        { ar: 'المركز الثالث في هاكاثون شفرة للألعاب الداخلي', en: '3rd place in Shafra Games’ internal hackathon' },
-        { ar: 'ألغاز مبنية على تصرفات اللاعب نفسه', en: 'Puzzles built on the player’s own behaviour' },
-        { ar: 'عربية أولًا مع دعم الإنجليزية', en: 'Arabic-first, with English support' }
-      ],
-      stack: ['Unity 6', 'C#', 'URP', 'Blender', 'Meshy', 'Mixamo', 'Android Studio'],
-      status: { ar: 'نسخة Android جاهزة للنشر سُلّمت لجهة التدريب', en: 'Publish-ready Android build delivered to the company' },
-      links: []
-    },
-    {
       id: 'usra', kind: 'web', featured: true,
-      name: { ar: 'أُسَر', en: 'Usra' },
+      name: { ar: 'منصة أُسَر', en: 'Usra Platform' },
       image: 'assets/web/usra-dashboard.webp', imageW: 792, imageH: 475,
       alt: { ar: 'لوحة تحكم الأسرة المنتجة في منصة أُسَر', en: 'Business dashboard in the Usra platform' },
-      type: { ar: 'منصة ويب · مشروع فريق', en: 'Web platform · Team project' },
+      type: { ar: 'منصة ويب · مشروع جماعي', en: 'Web platform · Team project' },
       badge: { ar: 'منشورة على الإنترنت', en: 'Live online' }, badgeIcon: 'live',
       short: {
-        ar: 'منصة تجمع الأسر المنتجة في مكان واحد: لكل أسرة متجر ولوحة تحكم، ويشتري العميل منها مباشرة.',
-        en: 'A marketplace for home-based businesses: each family gets a store and a dashboard, and customers buy from them directly.'
+        ar: 'منصة تجمع الأسر المنتجة في مكان واحد: لكل أسرة متجر ولوحة تحكم تدير منها منتجاتها وطلباتها، والعميل يتصفح ويطلب ويتابع طلبه.',
+        en: 'A marketplace that brings home-based businesses together: each family gets a store and a dashboard to run its products and orders, while customers browse, order and track them.'
+      },
+      problem: {
+        ar: 'كثير من الأسر المنتجة تبيع عبر الواتساب ومواقع التواصل بدون تنظيم للطلبات أو المخزون أو الفواتير، ويصعب على العميل الوصول إليها ومقارنة منتجاتها.',
+        en: 'Many home-based businesses sell over WhatsApp and social media with no way to organise orders, stock or invoices, and customers struggle to find and compare them.'
       },
       role: [
-        { ar: 'برمجة قسم التاجر: لوحة التحكم والمنتجات والمخزون والطلبات والفواتير.', en: 'Built the merchant side: dashboard, products, inventory, orders and invoices.' },
+        { ar: 'برمجة قسم التاجر كاملًا: لوحة التحكم والمنتجات والمخزون والطلبات والفواتير.', en: 'Built the full merchant section: dashboard, products, inventory, orders and invoices.' },
         { ar: 'تصميم تذييل الموقع وتنفيذه.', en: 'Designed and built the site footer.' },
         { ar: 'رفع المنصة على الاستضافة.', en: 'Deployed the platform to hosting.' }
       ],
       highlights: [
-        { ar: 'لوحة بإجمالي المبيعات والطلبات ورسم للمبيعات اليومية', en: 'Dashboard with total sales, orders and a daily sales chart' },
+        { ar: 'لوحة بإجمالي المبيعات والطلبات ورسم بياني للمبيعات اليومية', en: 'Dashboard with total sales, orders and a daily sales chart' },
         { ar: 'تنبيه عند انخفاض المخزون', en: 'Low-stock alerts' },
-        { ar: 'مساعد يقترح كميات الإنتاج ويتوقّع الطلب', en: 'Assistant that suggests production quantities and forecasts demand' }
+        { ar: 'سلة مشتريات وإتمام طلب وفاتورة لكل طلب', en: 'Cart, checkout and an invoice for every order' },
+        { ar: 'مساعد ذكي يقترح كمية الإنتاج ويتوقّع الطلب', en: 'Smart assistant that suggests production quantities and forecasts demand' }
       ],
-      stack: ['PHP', 'MySQL', 'JavaScript', 'HTML', 'CSS'],
+      tech: [
+        { ar: 'PHP بدون إطار عمل، وقاعدة بيانات MySQL من 13 جدولًا مترابطًا', en: 'Plain PHP with no framework, and a MySQL database of 13 related tables' },
+        { ar: 'الاتصال بقاعدة البيانات عبر PDO وPrepared Statements للحماية من حقن SQL', en: 'Database access through PDO prepared statements to prevent SQL injection' },
+        { ar: 'ثلاثة أدوار بصلاحيات مختلفة: المدير والتاجر والعميل', en: 'Three roles with separate permissions: admin, merchant and customer' },
+        { ar: 'واجهة عربية متجاوبة بـ Bootstrap، ورسوم بيانية بـ Chart.js', en: 'Responsive Arabic interface with Bootstrap, and charts with Chart.js' }
+      ],
+      stack: ['PHP', 'MySQL', 'JavaScript', 'Bootstrap', 'Chart.js', 'HTML', 'CSS'],
       status: { ar: 'منشورة ويمكن تجربتها', en: 'Live and usable' },
       links: [
         { kind: 'live', href: 'https://usra.cu.ma/' },
@@ -219,46 +208,31 @@ window.SITE = {
       ]
     },
     {
-      id: 'wick', kind: 'game',
-      name: { ar: 'WICK', en: 'WICK' },
-      image: 'assets/games/wick.webp', imageW: 1268, imageH: 668,
-      alt: { ar: 'القائمة الرئيسية للعبة WICK', en: 'Main menu of WICK' },
-      type: { ar: 'لعبة جوال ثلاثية الأبعاد · مشروع فريق', en: '3D mobile game · Team project' },
-      short: {
-        ar: 'لعبة مغامرات ومنصات بطلها شعلة شمعة صغيرة تستكشف عالمًا عملاقًا بالقفز والباركور، وتستخدم ذوبان الشمع وتصلّبه لفتح طرق جديدة.',
-        en: 'An adventure platformer starring a small candle flame that explores a giant world through jumps and parkour, melting and hardening wax to open new paths.'
-      },
-      role: [
-        { ar: 'تصميم المراحل 29 إلى 36 وبناؤها في عالمين: الساعة الكبرى والعالم المتجمد.', en: 'Designed and built levels 29–36 across two worlds: the Great Clock and the Frozen World.' },
-        { ar: 'مسارات الباركور والألغاز وبلورات الذاكرة ونقطة خروج لكل مرحلة، ومشهد نهاية العالم الثالث.', en: 'Parkour paths, puzzles, memory crystals and an exit for every level, plus the world-three ending scene.' },
-        { ar: 'المشهد الافتتاحي وربط الأصوات وتوحيد الواجهة.', en: 'The opening cutscene, sound hookup and UI consistency.' },
-        { ar: 'اختبار مراحلي على نسخة الفريق المدموجة وتسليمها.', en: 'Tested my levels on the merged team build and delivered them.' }
-      ],
-      highlights: [
-        { ar: 'ثماني مراحل كاملة من تصميمي داخل لعبة فريق', en: 'Eight complete levels of my own inside a team game' },
-        { ar: 'عمل جماعي عبر فروع GitHub', en: 'Teamwork through GitHub branches' }
-      ],
-      stack: ['Unity', 'C#', 'GitHub Desktop'],
-      status: { ar: 'سلّمت مراحلي؛ اللعبة مشروع فريق مستمر', en: 'My levels delivered; the game is an ongoing team project' },
-      links: []
-    },
-    {
-      id: 'rategames', kind: 'web',
+      id: 'rategames', kind: 'web', featured: true,
       name: { ar: 'RateGames', en: 'RateGames' },
       image: 'assets/web/rategames.webp', imageW: 1200, imageH: 750,
       alt: { ar: 'الصفحة الرئيسية لموقع RateGames', en: 'RateGames home page' },
       type: { ar: 'موقع ويب · مشروع فردي', en: 'Website · Solo project' },
       short: {
-        ar: 'موقع لتقييم ألعاب الفيديو: يعرض كل لعبة مع متوسط تقييمها وعدد مراجعاتها، ويتيح كتابة مراجعة بالنجوم وإضافة ألعاب.',
-        en: 'A video game review site: every game shows its average rating and review count, and visitors can post star reviews and add games.'
+        ar: 'موقع لتقييم ألعاب الفيديو ومراجعتها: يعرض كل لعبة مع متوسط تقييمها وعدد مراجعاتها، ويتيح كتابة مراجعة بالنجوم وإضافة ألعاب جديدة.',
+        en: 'A video game review site: every game shows its average rating and review count, and visitors can post star reviews and add new games.'
+      },
+      problem: {
+        ar: 'آراء اللاعبين متفرقة بين مواقع وحسابات كثيرة، ويصعب معرفة التقييم العام للعبة بسرعة قبل تجربتها.',
+        en: 'Player opinions are scattered across many sites and accounts, so it is hard to see a game’s overall rating quickly before trying it.'
       },
       role: [
-        { ar: 'صمّمت الموقع وبرمجته وقاعدة بياناته كاملة وحدي.', en: 'Designed and built the site and its database on my own.' },
-        { ar: 'قاعدة بيانات من جدولين مرتبطين، واستعلام يحسب متوسط التقييم لكل لعبة.', en: 'A two-table relational database and a query that averages each game’s rating.' }
+        { ar: 'صمّمت الموقع وبرمجته وقاعدة بياناته كاملة بشكل فردي.', en: 'Designed and built the site and its database on my own.' }
       ],
       highlights: [
-        { ar: 'صفحة لكل لعبة بمراجعاتها ونموذج تقييم من 1 إلى 5', en: 'A page per game with its reviews and a 1–5 star form' },
-        { ar: 'تصنيفات ملوّنة وحذف الألعاب', en: 'Colour-coded categories and game deletion' }
+        { ar: 'شريط إحصائيات: عدد الألعاب والمراجعات ومتوسط التقييم العام', en: 'Stats bar: number of games, reviews and the overall average' },
+        { ar: 'صفحة لكل لعبة بمراجعاتها ونموذج تقييم من 1 إلى 5 نجوم', en: 'A page per game with its reviews and a 1–5 star form' },
+        { ar: 'إضافة ألعاب بتصنيفات ملوّنة، وحذفها مع مراجعاتها', en: 'Add games with colour-coded categories, and delete them with their reviews' }
+      ],
+      tech: [
+        { ar: 'قاعدة بيانات من جدولين مترابطين (الألعاب والمراجعات)', en: 'Two related tables: games and reviews' },
+        { ar: 'استعلام LEFT JOIN مع AVG وCOUNT لحساب متوسط التقييم وعدد المراجعات', en: 'A LEFT JOIN query with AVG and COUNT for each game’s rating and review count' },
+        { ar: 'Prepared Statements للحماية من حقن SQL، وترميز utf8mb4 لدعم العربية', en: 'Prepared statements against SQL injection, and utf8mb4 encoding for Arabic' }
       ],
       stack: ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript', 'XAMPP'],
       status: { ar: 'مكتمل · يعمل محليًا عبر XAMPP', en: 'Complete · runs locally with XAMPP' },
@@ -271,17 +245,27 @@ window.SITE = {
       alt: { ar: 'واجهة نظام إدارة المكتبة', en: 'Library Management System interface' },
       type: { ar: 'تطبيق ويب · مشروع فردي', en: 'Web app · Solo project' },
       short: {
-        ar: 'إضافة الكتب والبحث فيها وتبديل حالتها بين متاح ومُعار وحذفها، مع عدّاد للإجمالي. يعمل بـ JavaScript فقط بدون قاعدة بيانات.',
-        en: 'Add, search and delete books and switch them between available and borrowed, with live totals. Plain JavaScript, no database.'
+        ar: 'تطبيق لإدارة كتب مكتبة صغيرة: إضافة الكتب والبحث الفوري فيها وتبديل حالتها بين متاح ومُعار، مع إحصائيات مباشرة.',
+        en: 'An app for managing a small library: add books, search them instantly and switch them between available and borrowed, with live totals.'
+      },
+      problem: {
+        ar: 'المكتبات الصغيرة تتابع الكتب غالبًا على الورق، فيصعب معرفة الكتب المعارة أو الوصول لكتاب معيّن بسرعة.',
+        en: 'Small libraries often track books on paper, which makes it hard to know what is borrowed or to find a specific book quickly.'
       },
       role: [
         { ar: 'التصميم والبرمجة والنشر على Netlify.', en: 'Design, development and deployment to Netlify.' },
-        { ar: 'توثيق مراحل التطوير ومخطط حالات الاستخدام.', en: 'Documented the development stages and a use-case diagram.' }
+        { ar: 'توثيق مراحل تطوير البرمجيات (SDLC) ومخطط حالات الاستخدام.', en: 'Documented the software development stages (SDLC) and a use-case diagram.' }
       ],
       highlights: [
-        { ar: 'تحديث فوري للواجهة بدون إعادة تحميل', en: 'Instant UI updates with no reload' }
+        { ar: 'بحث فوري بالعنوان أو المؤلف أو التصنيف أثناء الكتابة', en: 'Instant search by title, author or category as you type' },
+        { ar: 'تبديل حالة الكتاب بضغطة زر، وإحصائيات للمتاح والمُعار', en: 'One-click status toggle, with live available and borrowed counts' }
       ],
-      stack: ['JavaScript', 'HTML', 'CSS', 'Netlify'],
+      tech: [
+        { ar: 'JavaScript خام بدون مكتبات، والبيانات في مصفوفة داخل المتصفح', en: 'Vanilla JavaScript with no libraries; data held in an array in the browser' },
+        { ar: 'تصميم متجاوب بـ CSS Variables وFlexbox وMedia Queries', en: 'Responsive layout with CSS variables, Flexbox and media queries' },
+        { ar: 'مخطط حالات الاستخدام مرسوم بـ SVG داخل الصفحة', en: 'Use-case diagram drawn in SVG inside the page' }
+      ],
+      stack: ['JavaScript', 'HTML', 'CSS', 'SVG', 'Netlify'],
       status: { ar: 'منشور ويمكن تجربته', en: 'Live and usable' },
       links: [
         { kind: 'live', href: 'https://rad-kheer-d35a02.netlify.app/' },
@@ -295,40 +279,107 @@ window.SITE = {
       alt: { ar: 'جدول بيانات الطلاب مع أزرار التعديل والحذف', en: 'Student records table with edit and delete buttons' },
       type: { ar: 'تطبيق ويب · مشروع دراسي', en: 'Web app · College project' },
       short: {
-        ar: 'نظام لإدارة سجلات الطلاب بعد تسجيل الدخول: إضافة وعرض وتعديل وحذف، مع حفظ البيانات في MySQL.',
-        en: 'A student records system behind a login: add, view, edit and delete, with data stored in MySQL.'
+        ar: 'نظام لإدارة سجلات الطلاب بعد تسجيل الدخول: إضافة وعرض وتعديل وحذف، مع حفظ البيانات في قاعدة بيانات MySQL.',
+        en: 'A student records system behind a login: add, view, edit and delete, with data stored in a MySQL database.'
       },
       role: [],
       highlights: [
+        { ar: 'تسجيل دخول قبل الوصول إلى البيانات', en: 'Login before accessing the records' },
         { ar: 'عمليات CRUD كاملة على قاعدة البيانات', en: 'Full CRUD operations on the database' }
+      ],
+      tech: [
+        { ar: 'صفحات PHP منفصلة لكل عملية متصلة بقاعدة MySQL', en: 'Separate PHP pages for each operation, connected to MySQL' }
       ],
       stack: ['PHP', 'MySQL', 'HTML', 'CSS', 'XAMPP'],
       status: { ar: 'مكتمل · يعمل محليًا عبر XAMPP', en: 'Complete · runs locally with XAMPP' },
       links: [{ kind: 'code', href: 'https://github.com/Genaa06/Student-Management-System' }]
+    },
+    {
+      id: 'the-game-knows', kind: 'game', featured: true,
+      name: { ar: 'The Game Knows', en: 'The Game Knows' },
+      image: 'assets/games/the-game-knows.webp', imageW: 1268, imageH: 521,
+      alt: { ar: 'القائمة الرئيسية للعبة The Game Knows', en: 'Main menu of The Game Knows' },
+      type: { ar: 'لعبة جوال ثلاثية الأبعاد · مشروع فردي', en: '3D mobile game · Solo project' },
+      badge: { ar: 'المركز الثالث في الهاكاثون', en: '3rd place, hackathon' }, badgeIcon: 'trophy',
+      short: {
+        ar: 'لعبة رعب نفسي وألغاز من 20 طابقًا داخل منشأة غامضة. اللعبة تتذكّر ما يفعله اللاعب وتبني ألغازها عليه، وتحدد نهايته من بين ثلاث نهايات.',
+        en: 'A psychological horror puzzle game across 20 floors of a mysterious facility. It remembers what the player does, builds puzzles around it and picks one of three endings.'
+      },
+      role: [
+        { ar: 'صمّمت اللعبة وطوّرتها كاملة بشكل فردي في Unity.', en: 'Designed and built the whole game solo in Unity.' },
+        { ar: 'طوّرتها بعد الهاكاثون للجوال: التحكم باللمس واللغة الإنجليزية وتحسين الأداء.', en: 'After the hackathon, adapted it for mobile: touch controls, English support and performance work.' },
+        { ar: 'بنيت نسختي Windows وAndroid، وفحصت ملف APK في Android Studio قبل تسليمه.', en: 'Built Windows and Android versions and checked the APK in Android Studio before handing it over.' }
+      ],
+      highlights: [
+        { ar: 'المركز الثالث في هاكاثون شفرة للألعاب الداخلي', en: '3rd place in Shafra Games’ internal hackathon' },
+        { ar: 'ألغاز مبنية على تصرفات اللاعب نفسه', en: 'Puzzles built on the player’s own behaviour' },
+        { ar: 'عربية أولًا مع دعم الإنجليزية', en: 'Arabic-first, with English support' }
+      ],
+      tech: [
+        { ar: 'الطوابق العشرون تُبنى برمجيًا بـ C# بدل بنائها يدويًا في المشهد', en: 'All twenty floors are generated in C# code rather than built by hand' },
+        { ar: 'نظام حفظ مع نسخة احتياطية', en: 'A save system with a backup copy' },
+        { ar: 'إخفاء كل ما ليس في طابق اللاعب لتحسين الأداء على الجوال', en: 'Everything outside the player’s floor is switched off to keep mobile performance smooth' }
+      ],
+      stack: ['Unity 6', 'C#', 'URP', 'Blender', 'Meshy', 'Mixamo', 'Android Studio'],
+      status: { ar: 'مكتملة · نسختا Android وWindows سُلّمتا لجهة التدريب', en: 'Complete · Android and Windows builds delivered to the company' },
+      links: []
+    },
+    {
+      id: 'wick', kind: 'game',
+      name: { ar: 'WICK', en: 'WICK' },
+      image: 'assets/games/wick.webp', imageW: 1268, imageH: 668,
+      alt: { ar: 'القائمة الرئيسية للعبة WICK', en: 'Main menu of WICK' },
+      type: { ar: 'لعبة جوال ثلاثية الأبعاد · مشروع جماعي', en: '3D mobile game · Team project' },
+      short: {
+        ar: 'لعبة مغامرات ومنصات بطلها شعلة شمعة صغيرة تستكشف عالمًا عملاقًا بالقفز والباركور، وتستخدم ذوبان الشمع وتصلّبه لفتح طرق جديدة.',
+        en: 'An adventure platformer starring a small candle flame that explores a giant world through jumps and parkour, melting and hardening wax to open new paths.'
+      },
+      role: [
+        { ar: 'تصميم المراحل 29 إلى 36 وبناؤها في عالمين: الساعة الكبرى والعالم المتجمد.', en: 'Designed and built levels 29–36 across two worlds: the Great Clock and the Frozen World.' },
+        { ar: 'المشهد الافتتاحي وربط الأصوات وتوحيد الواجهة.', en: 'The opening cutscene, sound hookup and UI consistency.' },
+        { ar: 'اختبار مراحلي على نسخة الفريق المدموجة وتسليمها.', en: 'Tested my levels on the merged team build and delivered them.' }
+      ],
+      highlights: [
+        { ar: 'ثماني مراحل كاملة من تصميمي ضمن فريق من 7 مطوّرات', en: 'Eight complete levels of my own in a team of 7 developers' },
+        { ar: 'مسارات باركور وألغاز وبلورات ذاكرة ونقطة خروج لكل مرحلة', en: 'Parkour paths, puzzles, memory crystals and an exit for every level' }
+      ],
+      tech: [
+        { ar: 'عمل جماعي عبر فروع GitHub ودمج الأعمال وحل تعارض الملفات', en: 'Teamwork through GitHub branches, merging and resolving file conflicts' }
+      ],
+      stack: ['Unity', 'C#', 'GitHub Desktop'],
+      status: { ar: 'سلّمت مراحلي؛ اللعبة مشروع فريق مستمر', en: 'My levels delivered; the game is an ongoing team project' },
+      links: []
     }
   ],
 
-  /* uses: project ids that used the skill (empty = general) */
+  /* uses: kept for reference (not shown) */
   skills: [
-    { id: 'programming', icon: 'code', name: { ar: 'البرمجة', en: 'Programming' }, items: [
-      { n: 'C#', uses: ['the-game-knows', 'wick'] },
-      { n: 'JavaScript', uses: ['library', 'usra', 'rategames'] },
-      { n: 'PHP', uses: ['usra', 'rategames', 'student-management'] },
-      { n: 'SQL', uses: ['usra', 'rategames', 'student-management'] },
-      { n: 'PL/SQL', uses: [] }
-    ]},
-    { id: 'frontend', icon: 'layout', name: { ar: 'تطوير الواجهات', en: 'Frontend' }, items: [
-      { n: 'HTML5', uses: ['usra', 'rategames', 'library', 'student-management'] },
-      { n: 'CSS3', uses: ['usra', 'rategames', 'library', 'student-management'] },
-      { n: { ar: 'تصميم متجاوب', en: 'Responsive layouts' }, uses: ['usra', 'library'] },
-      { n: { ar: 'واجهات عربية RTL', en: 'Arabic RTL interfaces' }, uses: ['usra', 'rategames', 'the-game-knows'] }
-    ]},
     { id: 'web', icon: 'server', name: { ar: 'تطوير الويب وقواعد البيانات', en: 'Web & databases' }, items: [
       { n: 'MySQL', uses: ['usra', 'rategames', 'student-management'] },
       { n: 'phpMyAdmin', uses: ['rategames', 'student-management'] },
       { n: 'XAMPP', uses: ['rategames', 'student-management', 'usra'] },
       { n: 'Netlify', uses: ['library'] },
       { n: { ar: 'نشر على استضافة', en: 'Hosting deployment' }, uses: ['usra', 'library'] }
+    ]},
+    { id: 'frontend', icon: 'layout', name: { ar: 'تطوير الواجهات', en: 'Frontend' }, items: [
+      { n: 'HTML5', uses: ['usra', 'rategames', 'library', 'student-management'] },
+      { n: 'CSS3', uses: ['usra', 'rategames', 'library', 'student-management'] },
+      { n: 'Bootstrap', uses: ['usra'] },
+      { n: { ar: 'تصميم متجاوب', en: 'Responsive layouts' }, uses: ['usra', 'library'] },
+      { n: { ar: 'واجهات عربية RTL', en: 'Arabic RTL interfaces' }, uses: ['usra', 'rategames', 'the-game-knows'] }
+    ]},
+    { id: 'programming', icon: 'code', name: { ar: 'البرمجة', en: 'Programming' }, items: [
+      { n: 'PHP', uses: ['usra', 'rategames', 'student-management'] },
+      { n: 'JavaScript', uses: ['library', 'usra', 'rategames'] },
+      { n: 'SQL', uses: ['usra', 'rategames', 'student-management'] },
+      { n: 'C#', uses: ['the-game-knows', 'wick'] },
+      { n: 'PL/SQL', uses: [] }
+    ]},
+    { id: 'uiux', icon: 'pen', name: { ar: 'واجهات وتجربة المستخدم', en: 'UI / UX' }, items: [
+      { n: { ar: 'قوائم وواجهات الألعاب', en: 'Game menus & in-game UI' }, uses: ['the-game-knows', 'wick'] },
+      { n: { ar: 'لوحات التحكم', en: 'Dashboard interfaces' }, uses: ['usra'] },
+      { n: { ar: 'واجهات بلغتين', en: 'Bilingual interfaces' }, uses: ['the-game-knows'] },
+      { n: { ar: 'مخططات حالات الاستخدام', en: 'Use-case diagrams' }, uses: ['library'] }
     ]},
     { id: 'games', icon: 'gamepad', name: { ar: 'تطوير الألعاب', en: 'Game development' }, items: [
       { n: 'Unity 6', uses: ['the-game-knows', 'wick'] },
@@ -338,12 +389,6 @@ window.SITE = {
       { n: 'Meshy', uses: ['the-game-knows'] },
       { n: 'Mixamo', uses: ['the-game-knows'] },
       { n: { ar: 'بناء Android', en: 'Android builds' }, uses: ['the-game-knows'] }
-    ]},
-    { id: 'uiux', icon: 'pen', name: { ar: 'واجهات وتجربة المستخدم', en: 'UI / UX' }, items: [
-      { n: { ar: 'قوائم وواجهات الألعاب', en: 'Game menus & in-game UI' }, uses: ['the-game-knows', 'wick'] },
-      { n: { ar: 'لوحات التحكم', en: 'Dashboard interfaces' }, uses: ['usra'] },
-      { n: { ar: 'واجهات بلغتين', en: 'Bilingual interfaces' }, uses: ['the-game-knows'] },
-      { n: { ar: 'مخططات حالات الاستخدام', en: 'Use-case diagrams' }, uses: ['library'] }
     ]},
     { id: 'tools', icon: 'tool', name: { ar: 'الأدوات', en: 'Tools' }, items: [
       { n: 'Git', uses: ['wick'] },

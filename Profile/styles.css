@@ -340,6 +340,11 @@ bdi { unicode-bidi: isolate; }
 .card-title { font-size: clamp(1.35rem, 1.1rem + .8vw, 1.85rem); line-height: 1.2; }
 .card-short { color: var(--ink-2); max-width: 58ch; }
 .card-role { font-size: .9375rem; color: var(--muted); }
+.card-feats { display: grid; gap: .3rem; font-size: .9375rem; color: var(--ink-2); }
+.card-feats li { position: relative; padding-inline-start: 1.2rem; }
+.card-feats li::before { content: ""; position: absolute; inset-inline-start: 0; top: .78em; width: .55rem; height: 1px; background: var(--amber); }
+.m-main { display: grid; gap: 1.5rem; align-content: start; }
+.m-main > div > p:not(.m-label) { color: var(--ink-2); }
 .card-role b { color: var(--ink); font-weight: 600; }
 .card-foot { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.25rem; margin-top: .5rem; }
 .card-foot .btn { min-height: 44px; padding: 0 1.1rem; font-size: .9rem; }
