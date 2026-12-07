@@ -11,6 +11,7 @@ Open `Profile/index.html` to view it.
 - `Profile/script.js`: rendering and interactions (hero 3D core, project dialog, filters, cursor, reveals)
 - `Profile/styles.css`: design tokens and layout
 - `Profile/assets/`: real screenshots of the games and websites
+- `Profile/CV-Ghina-Alotaibi-EN.pdf`: CV (English), linked from the hero and contact sections
 - `DESIGN.md`: the design system: colours, type, layout, motion rules
 
 ## Adding a project
