@@ -8,7 +8,7 @@ Open `Profile/index.html` to view it.
 ## Structure
 - `Profile/index.html`: page shell and sections
 - `Profile/content.js`: **all text and data** (experience, projects, skills, certificates) in Arabic and English. Edit here to update the site.
-- `Profile/script.js`: rendering and interactions (hero 3D core, project dialog, filters, skills explorer, cursor, reveals)
+- `Profile/script.js`: rendering and interactions (hero 3D core, project dialog, filters, cursor, reveals)
 - `Profile/styles.css`: design tokens and layout
 - `Profile/assets/`: real screenshots of the games and websites
 - `DESIGN.md`: the design system: colours, type, layout, motion rules
