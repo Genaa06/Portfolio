@@ -1,16 +1,17 @@
-# Gena Alotaibi — Portfolio
+# Ghina Alotaibi — Portfolio
 
-Personal portfolio of Gena (Ghina) Alotaibi, web and game developer in Riyadh.
-Bilingual (Arabic / English) with light and dark themes. Plain HTML, CSS and JavaScript — no build step.
+Personal portfolio of Ghina Alotaibi, software and game developer in Riyadh.
+Bilingual (Arabic / English), hand-built with HTML, CSS and JavaScript. No build step and no dependencies.
 
-The site lives in `Profile/`. Open `Profile/index.html` to view it.
+Open `Profile/index.html` to view it.
 
-## Contents
-- Experience: cooperative training at Shafra Games
-- Games: The Game Knows, WICK
-- Web projects: Usra, Library Management System, Rategames, Student Management System
-- Skills, education, certificates, contact
+## Structure
+- `Profile/index.html`: page shell and sections
+- `Profile/content.js`: **all text and data** (experience, projects, skills, certificates) in Arabic and English. Edit here to update the site.
+- `Profile/script.js`: rendering and interactions (hero 3D core, project dialog, filters, skills explorer, cursor, reveals)
+- `Profile/styles.css`: design tokens and layout
+- `Profile/assets/`: real screenshots of the games and websites
+- `DESIGN.md`: the design system: colours, type, layout, motion rules
 
-## Images
-- `Profile/assets/web/` — screenshots of the live websites
-- `Profile/assets/games/` — main-menu screenshot of each game.
+## Adding a project
+Add an object to `projects` in `content.js` (copy an existing one), put its screenshot in `Profile/assets/`, and set `featured: true` if it should get a large card.
