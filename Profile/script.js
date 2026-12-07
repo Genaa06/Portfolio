@@ -19,8 +19,10 @@
   };
 
   let lang = root.dataset.lang === 'ar' ? 'ar' : 'en';
-  const L = v => (v && typeof v === 'object' && 'en' in v) ? v[lang] : v;          // pick language
-  const T = path => path.split('.').reduce((o, k) => (o ? o[k] : undefined), S.ui[lang]);
+  // Arabic: keep "C#" reading left-to-right next to Arabic letters (adds an LRM)
+  const bidi = v => (lang === 'ar' && typeof v === 'string') ? v.replace(/C#(?!\u200E)/g, 'C#\u200E') : v;
+  const L = v => bidi((v && typeof v === 'object' && 'en' in v) ? v[lang] : v);   // pick language
+  const T = path => { const v = path.split('.').reduce((o, k) => (o ? o[k] : undefined), S.ui[lang]); return Array.isArray(v) ? v.map(x => typeof x === 'string' ? bidi(x) : x) : bidi(v); };
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
   const ICON = {
@@ -44,7 +46,7 @@
      Rendering
      --------------------------------------------------------------------- */
   const fmtMonth = iso => new Intl.DateTimeFormat(lang === 'ar' ? 'ar-SA-u-ca-gregory-nu-latn' : 'en-GB', { month: 'short', year: 'numeric' }).format(new Date(iso + 'T12:00:00'));
-  const weeksBetween = (a, b) => Math.round((new Date(b) - new Date(a)) / (7 * 864e5));
+  const monthsBetween = (a, b) => { const x = new Date(a), y = new Date(b); return (y.getFullYear() - x.getFullYear()) * 12 + y.getMonth() - x.getMonth() + 1; };
 
   function renderText() {
     $$('[data-t]').forEach(el => { const v = T(el.dataset.t); if (typeof v === 'string') el.textContent = v; });
@@ -63,18 +65,15 @@
 
   function renderExperience() {
     const x = S.experience;
-    const weeks = weeksBetween(x.start, x.end);
+    const months = monthsBetween(x.start, x.end);
     $('#xp').innerHTML = `
       <div class="xp-rail">
         <p class="xp-dates"><time datetime="${x.start}">${esc(fmtMonth(x.start))}</time> — <time datetime="${x.end}">${esc(fmtMonth(x.end))}</time></p>
         <div class="xp-meta">
-          <span class="pill">${ICON.clock}${esc(T('duration')(weeks))}</span>
+          <span class="pill">${ICON.clock}${esc(T('duration')(months))}</span>
           <span class="pill">${ICON.pin}${esc(L(x.mode))}</span>
         </div>
-        <div>
-          <div class="xp-progress" aria-hidden="true"><i id="xpBar"></i></div>
-          <p class="xp-weeks" aria-hidden="true"><span class="tnum">1</span><span class="tnum">${weeks}</span></p>
-        </div>
+        <div class="xp-progress" aria-hidden="true"><i id="xpBar"></i></div>
         <span class="pill pill-amber">${ICON.trophy}${esc(L(x.highlight))}</span>
       </div>
       <div class="xp-main">
@@ -132,22 +131,8 @@
     $('#skillsGrid').innerHTML = S.skills.map(g => `
       <div class="sk-group reveal">
         <div class="sk-head"><span class="sk-icon">${ICON[g.icon] || ''}</span><h3 class="sk-name">${esc(L(g.name))}</h3></div>
-        <div class="sk-items">${g.items.map((it, i) => `<button type="button" aria-pressed="false" data-g="${g.id}" data-i="${i}">${esc(L(it.n))}</button>`).join('')}</div>
+        <ul class="sk-items">${g.items.map(it => `<li>${esc(L(it.n))}</li>`).join('')}</ul>
       </div>`).join('');
-    showUsed(null);
-  }
-
-  function showUsed(btn) {
-    $$('#skillsGrid button[aria-pressed="true"]').forEach(b => b.setAttribute('aria-pressed', 'false'));
-    const skillEl = $('#usedSkill'), list = $('#usedList');
-    if (!btn) { skillEl.textContent = '—'; list.innerHTML = `<li class="used-empty">${esc(T('usedPrompt'))}</li>`; return; }
-    btn.setAttribute('aria-pressed', 'true');
-    const g = S.skills.find(x => x.id === btn.dataset.g), it = g.items[+btn.dataset.i];
-    skillEl.textContent = L(it.n);
-    const projects = it.uses.map(id => S.projects.find(p => p.id === id)).filter(Boolean);
-    list.innerHTML = projects.length
-      ? projects.map(p => `<li><button type="button" data-open="${p.id}">${esc(L(p.name))} ${ICON.arrow}</button></li>`).join('')
-      : `<li class="used-empty">${esc(T('usedNone'))}</li>`;
   }
 
   function renderCerts() {
@@ -344,14 +329,6 @@
       openModal(S.projects[(i + step + S.projects.length) % S.projects.length].id, returnFocus);
     }
   });
-
-  /* ---------------------------------------------------------------------
-     Skills: which projects used a skill
-     --------------------------------------------------------------------- */
-  const skillsGrid = $('#skillsGrid');
-  skillsGrid.addEventListener('click', e => { const b = e.target.closest('button[data-g]'); if (b) showUsed(b); });
-  if (finePointer) skillsGrid.addEventListener('pointerover', e => { const b = e.target.closest('button[data-g]'); if (b) showUsed(b); });
-  skillsGrid.addEventListener('focusin', e => { const b = e.target.closest('button[data-g]'); if (b) showUsed(b); });
 
   /* ---------------------------------------------------------------------
      Copy email + toast

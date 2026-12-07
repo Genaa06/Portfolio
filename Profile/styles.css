@@ -295,7 +295,6 @@ bdi { unicode-bidi: isolate; }
 .xp-progress { height: 3px; background: var(--line); border-radius: 3px; overflow: hidden; }
 .xp-progress i { display: block; height: 100%; background: var(--amber); transform-origin: left; transform: scaleX(var(--p, 1)); }
 :root[dir="rtl"] .xp-progress i { transform-origin: right; }
-.xp-weeks { display: flex; justify-content: space-between; font-size: .8125rem; color: var(--muted); }
 .xp-main { padding: clamp(24px, 3vw, 40px); display: grid; gap: 1.5rem; }
 .xp-company { font-size: .9375rem; color: var(--amber-2); font-weight: 500; }
 .xp-title { font-size: clamp(1.4rem, 1.1rem + 1vw, 2rem); line-height: 1.2; margin-top: .35rem; }
@@ -397,18 +396,8 @@ bdi { unicode-bidi: isolate; }
 :root[dir="rtl"] .m-nav svg { transform: scaleX(-1); }
 
 /* ---------- Skills ---------- */
-.skills-layout { display: grid; gap: clamp(20px, 3vw, 32px); }
-@media (min-width: 1024px) { .skills-layout { grid-template-columns: minmax(0, 1fr) 300px; align-items: start; } .used { position: sticky; top: calc(var(--nav-h) + 24px); } }
-@media (max-width: 1023px) {
-  /* keep the answer in view while tapping skills */
-  .used { position: sticky; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); min-height: 0; padding: 14px 18px; display: grid; grid-template-columns: auto 1fr; gap: .2rem 1rem; align-items: baseline; box-shadow: 0 -6px 24px rgba(6,5,14,.6), 0 0 0 1px var(--line-2); }
-  .used-label { grid-column: 1 / -1; }
-  .used-skill { margin: 0; font-size: 1.15rem; }
-  .used-list { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
-}
 .skills-grid { display: grid; gap: 1px; grid-template-columns: minmax(0, 1fr); background: var(--line); border: 1px solid var(--line); border-radius: var(--r-card); overflow: hidden; }
 @media (min-width: 640px) { .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 1280px) { .skills-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .sk-group { background: var(--deep); padding: clamp(20px, 2.2vw, 28px); display: grid; gap: 1rem; align-content: start; transition: background-color .25s ease-out; }
 .sk-group:hover, .sk-group:focus-within { background: #141130; }
 .sk-head { display: flex; align-items: center; gap: .7rem; }
@@ -416,22 +405,11 @@ bdi { unicode-bidi: isolate; }
 .sk-icon svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .sk-name { font-size: 1.05rem; }
 .sk-items { display: flex; flex-wrap: wrap; gap: .45rem; }
-.sk-items button {
-  min-height: 36px; padding: 0 .75rem; border-radius: 8px; border: 1px solid var(--line-2); background: rgba(255, 255, 255, .025);
-  color: var(--ink-2); font-size: .875rem; cursor: pointer; unicode-bidi: plaintext; transition: border-color .2s ease-out, background-color .2s ease-out, color .2s ease-out;
+@media (min-width: 1024px) { .skills-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.sk-items li {
+  padding: .3rem .75rem; border-radius: 8px; border: 1px solid var(--line-2); background: rgba(255, 255, 255, .025);
+  color: var(--ink-2); font-size: .875rem; unicode-bidi: plaintext;
 }
-.sk-items button:hover, .sk-items button[aria-pressed="true"] { border-color: rgba(255, 208, 138, .55); color: var(--ink); background: rgba(255, 181, 71, .08); }
-.used { border: 1px solid var(--line); border-radius: var(--r-card); padding: 24px; background: var(--surface); box-shadow: var(--shadow-warm); min-height: 180px; }
-.used-label { font-size: .8125rem; color: var(--muted); }
-.used-skill { unicode-bidi: plaintext; font-family: var(--font-display); font-size: 1.5rem; color: var(--ink); margin: .25rem 0 1rem; }
-.used-list { display: grid; gap: .5rem; }
-.used-list li { color: var(--ink-2); }
-.used-list button { all: unset; cursor: pointer; display: inline-flex; gap: .5rem; align-items: center; color: var(--amber-2); }
-.used-list button:hover { color: var(--amber); }
-.used-list svg { width: 14px; height: 14px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; }
-:root[dir="rtl"] .used-list svg { transform: scaleX(-1); }
-.used-list button:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
-.used-empty { color: var(--muted); font-size: .9375rem; }
 
 /* ---------- Education ---------- */
 .edu-grid { display: grid; gap: clamp(28px, 4vw, 48px); }

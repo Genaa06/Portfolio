@@ -30,11 +30,11 @@ window.SITE = {
       coreLabel: 'مجسّم تفاعلي: كرة من النقاط تدور حولها أدواتي الأساسية',
 
       aboutTitle: 'نبذة عني',
-      aboutLead: 'أبني للويب وللألعاب، وأحب المشكلة التي تنتهي بشيء يستخدمه الناس أو يلعبونه.',
+      aboutLead: 'مطوّرة برمجيات متخصصة في تطوير الويب والألعاب، أركّز على بناء أنظمة عملية وتجارب رقمية متكاملة.',
       aboutBody: [
-        'درست البرمجة وتطوير الويب في الكلية التقنية الرقمية بالرياض، وبنيت أنظمة ويب بـ PHP وMySQL وواجهات تعمل على كل الشاشات.',
-        'في تدريبي التعاوني بشركة شفرة للألعاب دخلت عالم Unity وC# لأول مرة، وانتهيت بلعبة جوال كاملة بنيتها وحدي ومراحل في لعبة فريق كبيرة.',
-        'أتعلم بسرعة، وأختبر قبل التسليم، وأبحث الآن عن بيئة عمل احترافية أطوّر فيها مهاراتي مع فريق.'
+        'حاصلة على تأهيل في البرمجة وتطوير الويب من الكلية التقنية الرقمية للبنات بالرياض، ولديّ خبرة في تطوير أنظمة الويب باستخدام PHP وMySQL وJavaScript وبناء واجهات متجاوبة.',
+        'أكملت التدريب التعاوني في شركة شفرة للألعاب، حيث عملت على تطوير ألعاب باستخدام Unity وC#، شملت لعبة جوال طوّرتها بشكل فردي، ومراحل ضمن مشروع جماعي.',
+        'أسعى إلى الانضمام إلى بيئة عمل احترافية أسهم فيها بمهاراتي التقنية وأواصل تطويرها.'
       ],
       aboutFacts: [
         { k: 'أعمل على', v: 'تطوير الويب · تطوير الألعاب' },
@@ -44,7 +44,7 @@ window.SITE = {
 
       expTitle: 'الخبرة العملية',
       expIntro: 'تدريب تعاوني في قسم تطوير الألعاب.',
-      duration: n => `${n} أسبوعًا`,
+      duration: n => `${n} أشهر`,
       present: 'حتى الآن',
       respTitle: 'ما كنت أعمل عليه',
       toolsTitle: 'الأدوات',
@@ -57,17 +57,14 @@ window.SITE = {
       prev: 'المشروع السابق', next: 'المشروع التالي',
 
       skillsTitle: 'المهارات التقنية',
-      skillsIntro: 'مرّر أو اضغط على أي مهارة لترى أين استخدمتها.',
-      usedIn: 'استخدمتها في',
-      usedNone: 'مهارة عامة أستخدمها في أكثر من عمل.',
-      usedPrompt: 'اختر مهارة.',
+      skillsIntro: 'التقنيات والأدوات التي أعمل بها، مقسّمة حسب المجال.',
 
       eduTitle: 'التعليم والشهادات',
       degree: 'دبلوم البرمجة وتطوير الويب',
       college: 'الكلية التقنية الرقمية للبنات — الرياض',
       gpaLabel: 'المعدل التراكمي',
       gpaAria: 'المعدل التراكمي 4.89 من 5',
-      eduNote: 'أنهيت التدريب التعاوني في ديسمبر 2026.',
+      eduNote: 'أنهيت التدريب التعاوني في نوفمبر 2026.',
       certsTitle: 'الشهادات',
       view: 'عرض الشهادة',
 
@@ -97,11 +94,11 @@ window.SITE = {
       coreLabel: 'Interactive object: a point sphere with my core tools orbiting it',
 
       aboutTitle: 'About',
-      aboutLead: 'I build for the web and for games, and I like problems that end in something people can use or play.',
+      aboutLead: 'A software developer focused on web and game development, building practical systems and complete digital experiences.',
       aboutBody: [
-        'I studied Programming & Web Development at the Digital Technical College in Riyadh, building PHP and MySQL web systems and interfaces that work on any screen.',
-        'During my co-op at Shafra Games I picked up Unity and C# for the first time and finished with a complete mobile game I built solo, plus levels for a large team game.',
-        'I learn fast, test before I ship, and I’m looking for a professional team where I can keep growing.'
+        'I studied Programming and Web Development at the Digital Technical College for Girls in Riyadh, with experience developing web systems in PHP, MySQL and JavaScript and building responsive interfaces.',
+        'I completed my cooperative training at Shafra Games, developing games in Unity and C#, including a mobile game I built independently and levels for a team project.',
+        'I am seeking to join a professional environment where I can contribute my technical skills and continue to develop them.'
       ],
       aboutFacts: [
         { k: 'I work on', v: 'Web development · Game development' },
@@ -111,7 +108,7 @@ window.SITE = {
 
       expTitle: 'Experience',
       expIntro: 'Cooperative training in the game development department.',
-      duration: n => `${n} weeks`,
+      duration: n => `${n} months`,
       present: 'Present',
       respTitle: 'What I worked on',
       toolsTitle: 'Tools',
@@ -124,17 +121,14 @@ window.SITE = {
       prev: 'Previous project', next: 'Next project',
 
       skillsTitle: 'Skills',
-      skillsIntro: 'Hover or tap a skill to see where I used it.',
-      usedIn: 'Used in',
-      usedNone: 'A general skill I use across my work.',
-      usedPrompt: 'Pick a skill.',
+      skillsIntro: 'Technologies and tools I work with, grouped by area.',
 
       eduTitle: 'Education & certificates',
       degree: 'Diploma in Programming & Web Development',
       college: 'Digital Technical College for Girls — Riyadh',
       gpaLabel: 'GPA',
       gpaAria: 'GPA 4.89 out of 5',
-      eduNote: 'Completed cooperative training in December 2026.',
+      eduNote: 'Completed cooperative training in November 2026.',
       certsTitle: 'Certificates',
       view: 'View certificate',
 
@@ -152,22 +146,18 @@ window.SITE = {
     title: { ar: 'متدرّبة تطوير ألعاب — تدريب تعاوني', en: 'Game Development Trainee — Cooperative Training' },
     dept: { ar: 'قسم تطوير الألعاب', en: 'Game Development Department' },
     mode: { ar: 'عن بُعد وحضوري', en: 'Remote & on-site' },
-    start: '2026-08-30',
-    end: '2026-12-06',
+    start: '2026-09-01',
+    end: '2026-11-30',
     summary: {
       ar: 'عملت ضمن قسم تطوير الألعاب على ألعاب Unity فردية وجماعية، وبدأت التدريب بتطوير مواقع ويب وقواعد بيانات.',
       en: 'I worked in the game development department on solo and team Unity games, after starting the training on web systems and databases.'
     },
     highlight: { ar: 'المركز الثالث في هاكاثون الشركة الداخلي', en: '3rd place in the company’s internal hackathon' },
     responsibilities: [
-      { ar: 'برمجة أنظمة الألعاب بـ C# في Unity: الحركة والحفظ والمراحل والواجهات.', en: 'Programmed game systems in C# with Unity: movement, saving, levels and in-game UI.' },
-      { ar: 'تصميم المراحل وبناؤها وتطوير تجربة اللعب داخلها.', en: 'Designed and built levels, and refined the gameplay inside them.' },
-      { ar: 'تجهيز لعبة للجوال: التحكم باللمس وتحسين الأداء وبناء نسخة Android وفحصها.', en: 'Prepared a game for mobile: touch controls, performance work, and an Android build checked before hand-off.' },
-      { ar: 'العمل في فريق عبر فروع GitHub ودمج الأعمال وحل تعارض الملفات.', en: 'Worked in a team through GitHub branches: merging work and resolving file conflicts.' },
-      { ar: 'اختبار المراحل وإصلاح الأخطاء قبل التسليم.', en: 'Tested levels and fixed bugs before each delivery.' },
-      { ar: 'تجهيز مجسّمات ثلاثية الأبعاد وتحريكها وإدخالها إلى Unity.', en: 'Prepared and animated 3D models and brought them into Unity.' },
-      { ar: 'تطوير مواقع ويب بـ PHP وMySQL في أسابيع التدريب الأولى.', en: 'Built web systems with PHP and MySQL in the first weeks.' },
-      { ar: 'تقارير أسبوعية وعرض العمل على المشرفة وتطبيق ملاحظاتها.', en: 'Wrote weekly reports, presented work to my supervisor and applied her feedback.' }
+      { ar: 'تطوير ألعاب بـ Unity وC#: الأنظمة والمراحل والواجهات.', en: 'Developed games in Unity and C#: systems, levels and UI.' },
+      { ar: 'تجهيز لعبة للجوال وتحسين أدائها وبناء نسخة Android.', en: 'Prepared a game for mobile, optimised it and built for Android.' },
+      { ar: 'العمل ضمن فريق عبر GitHub، واختبار العمل وإصلاح الأخطاء.', en: 'Worked in a team through GitHub, testing work and fixing bugs.' },
+      { ar: 'تطوير أنظمة ويب بـ PHP وMySQL.', en: 'Built web systems with PHP and MySQL.' }
     ],
     tools: ['Unity 6', 'C#', 'Visual Studio', 'Blender', 'Meshy', 'Mixamo', 'Android Studio', 'GitHub Desktop', 'PHP', 'MySQL']
   },
