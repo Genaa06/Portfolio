@@ -19,7 +19,7 @@ window.SITE = {
       skip: 'تخطَّ إلى المحتوى',
       nav: { about: 'نبذة', experience: 'الخبرة', work: 'الأعمال', skills: 'المهارات', education: 'التعليم', contact: 'تواصل' },
       menu: 'القائمة', close: 'إغلاق', langSwitch: 'English',
-      status: 'متاحة لفرص عمل جديدة',
+      status: 'حديثة تخرج · متاحة لفرص عمل جديدة',
       fullName: 'غنى العتيبي',
       role: 'مطوّرة ويب',
       tagline: 'أبني تطبيقات ويب متكاملة من الواجهة إلى قاعدة البيانات، مع خبرة في تطوير الألعاب بمحرك Unity.',
@@ -33,9 +33,9 @@ window.SITE = {
       coreLabel: 'مجسّم تفاعلي: كرة من النقاط تدور حولها أدواتي الأساسية',
 
       aboutTitle: 'نبذة عني',
-      aboutLead: 'مطوّرة ويب أركّز على بناء أنظمة عملية مرتبطة بقواعد البيانات، بواجهات واضحة تعمل على كل الشاشات.',
+      aboutLead: 'خريجة حديثة ومطوّرة ويب أركّز على بناء أنظمة عملية مرتبطة بقواعد البيانات، بواجهات واضحة تعمل على كل الشاشات.',
       aboutBody: [
-        'حاصلة على تأهيل في البرمجة وتطوير الويب من الكلية التقنية الرقمية للبنات بالرياض، ولديّ خبرة في تطوير أنظمة الويب باستخدام PHP وMySQL وJavaScript وبناء واجهات متجاوبة.',
+        'تخرجت من دبلوم البرمجة وتطوير الويب في الكلية التقنية الرقمية للبنات بالرياض بمعدل 4.89 من 5، ولديّ خبرة في تطوير أنظمة الويب باستخدام PHP وMySQL وJavaScript وبناء واجهات متجاوبة.',
         'أكملت التدريب التعاوني في شركة شفرة للألعاب، وشاركت فيه في تطوير منصة ويب منشورة وأنظمة مرتبطة بقواعد البيانات، إلى جانب تطوير ألعاب بمحرك Unity ولغة C#.',
         'أسعى إلى الانضمام إلى فريق تطوير ويب احترافي أسهم فيه بمهاراتي التقنية وأواصل تطويرها.'
       ],
@@ -68,7 +68,7 @@ window.SITE = {
       college: 'الكلية التقنية الرقمية للبنات — الرياض',
       gpaLabel: 'المعدل التراكمي',
       gpaAria: 'المعدل التراكمي 4.89 من 5',
-      eduNote: 'أنهيت التدريب التعاوني في نوفمبر 2026.',
+      eduNote: 'تخرجت عام 2026 بعد إكمال التدريب التعاوني في شركة شفرة للألعاب.',
       certsTitle: 'الشهادات',
       view: 'عرض الشهادة',
 
@@ -84,7 +84,7 @@ window.SITE = {
       skip: 'Skip to content',
       nav: { about: 'About', experience: 'Experience', work: 'Work', skills: 'Skills', education: 'Education', contact: 'Contact' },
       menu: 'Menu', close: 'Close', langSwitch: 'العربية',
-      status: 'Open to new opportunities',
+      status: 'Recent graduate · open to new opportunities',
       fullName: 'Ghina Alotaibi',
       role: 'Web Developer',
       tagline: 'I build complete web applications, from the interface to the database, with hands-on game development experience in Unity.',
@@ -98,9 +98,9 @@ window.SITE = {
       coreLabel: 'Interactive object: a point sphere with my core tools orbiting it',
 
       aboutTitle: 'About',
-      aboutLead: 'A web developer focused on practical, database-driven systems with clear interfaces that work on every screen.',
+      aboutLead: 'A recent graduate and web developer focused on practical, database-driven systems with clear interfaces that work on every screen.',
       aboutBody: [
-        'I studied Programming and Web Development at the Digital Technical College for Girls in Riyadh, with experience developing web systems in PHP, MySQL and JavaScript and building responsive interfaces.',
+        'I graduated with a Diploma in Programming and Web Development from the Digital Technical College for Girls in Riyadh with a GPA of 4.89/5, and have experience developing web systems in PHP, MySQL and JavaScript and building responsive interfaces.',
         'I completed my cooperative training at Shafra Games, where I contributed to a live web platform and database-driven systems, alongside game development in Unity and C#.',
         'I am seeking to join a professional web development team where I can contribute my technical skills and continue to develop them.'
       ],
@@ -133,7 +133,7 @@ window.SITE = {
       college: 'Digital Technical College for Girls — Riyadh',
       gpaLabel: 'GPA',
       gpaAria: 'GPA 4.89 out of 5',
-      eduNote: 'Completed cooperative training in November 2026.',
+      eduNote: 'Graduated in 2026 after completing cooperative training at Shafra Games.',
       certsTitle: 'Certificates',
       view: 'View certificate',
 
