@@ -141,8 +141,8 @@
   function renderCerts() {
     $('#certList').innerHTML = S.certificates.map(c => `
       <li class="cert">
-        <div><p class="cert-name">${esc(L(c.name))}</p><p class="cert-by">${esc(L(c.by))}</p></div>
-        <span class="cert-year">${c.year}</span>
+        <div><p class="cert-name">${esc(bidi(L(c.name)))}</p><p class="cert-by">${esc(L(c.by))}</p></div>
+        <span class="cert-year">${esc(c.date ? fmtMonth(c.date) : String(c.year))}</span>
         <a class="link-arrow" href="${esc(c.file)}" target="_blank" rel="noopener">${esc(T('view'))}</a>
       </li>`).join('');
   }

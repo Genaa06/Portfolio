@@ -42,7 +42,8 @@ window.SITE = {
       aboutFacts: [
         { k: 'التخصص', v: 'تطوير الويب، مع خبرة في تطوير الألعاب' },
         { k: 'أدواتي الأساسية', v: 'PHP · MySQL · JavaScript · HTML · CSS' },
-        { k: 'اللغات', v: 'العربية · الإنجليزية' }
+        { k: 'اللغات', v: 'العربية · الإنجليزية' },
+        { k: 'التوفر', v: 'متاحة للعمل فورًا' }
       ],
 
       expTitle: 'الخبرة العملية',
@@ -56,7 +57,7 @@ window.SITE = {
       workIntro: 'أنظمة ويب بنيتها في التدريب والدراسة، إلى جانب ألعاب طوّرتها بمحرك Unity. اضغط على أي مشروع لتفاصيله.',
       filters: { all: 'الكل', game: 'ألعاب', web: 'ويب' },
       details: 'التفاصيل', live: 'زيارة الموقع', code: 'الكود', noLinks: 'الكود خاص بجهة التدريب',
-      type: 'النوع', myRole: 'دوري', highlights: 'أبرز المزايا', stack: 'التقنيات', statusLabel: 'الحالة', problem: 'المشكلة التي يحلها', tech: 'تفاصيل تقنية', overview: 'نظرة عامة',
+      type: 'النوع', myRole: 'ما قمت به', highlights: 'أبرز المزايا', stack: 'التقنيات', statusLabel: 'الحالة', problem: 'المشكلة التي يحلها', tech: 'تفاصيل تقنية', overview: 'نظرة عامة',
       prev: 'المشروع السابق', next: 'المشروع التالي',
 
       skillsTitle: 'المهارات التقنية',
@@ -106,7 +107,8 @@ window.SITE = {
       aboutFacts: [
         { k: 'Focus', v: 'Web development, with game development experience' },
         { k: 'Core tools', v: 'PHP · MySQL · JavaScript · HTML · CSS' },
-        { k: 'Languages', v: 'Arabic · English' }
+        { k: 'Languages', v: 'Arabic · English' },
+        { k: 'Availability', v: 'Available to start now' }
       ],
 
       expTitle: 'Experience',
@@ -120,7 +122,7 @@ window.SITE = {
       workIntro: 'Web systems I built during training and study, alongside games developed in Unity. Open any project for the details.',
       filters: { all: 'All', game: 'Games', web: 'Web' },
       details: 'Details', live: 'Visit site', code: 'Code', noLinks: 'Code belongs to the training company',
-      type: 'Type', myRole: 'My role', highlights: 'Key features', stack: 'Stack', statusLabel: 'Status', problem: 'The problem', tech: 'Technical details', overview: 'Overview',
+      type: 'Type', myRole: 'What I did', highlights: 'Key features', stack: 'Stack', statusLabel: 'Status', problem: 'The problem', tech: 'Technical details', overview: 'Overview',
       prev: 'Previous project', next: 'Next project',
 
       skillsTitle: 'Skills',
@@ -152,8 +154,8 @@ window.SITE = {
     start: '2026-09-01',
     end: '2026-11-30',
     summary: {
-      ar: 'طوّرت تطبيقات ويب مرتبطة بقواعد البيانات، منها منصة منشورة على الإنترنت، ثم عملت على ألعاب Unity فردية وجماعية.',
-      en: 'I developed database-driven web applications, including a live platform, then worked on solo and team Unity games.'
+      ar: 'طوّرت تطبيقات ويب مرتبطة بقواعد البيانات، منها منصة منشورة على الإنترنت، ثم طوّرت ألعابًا ثلاثية الأبعاد بمحرك Unity.',
+      en: 'I developed database-driven web applications, including a live platform, then developed 3D games in Unity.'
     },
     highlight: { ar: 'المركز الثالث في هاكاثون الشركة الداخلي', en: '3rd place in the company’s internal hackathon' },
     responsibilities: [
@@ -173,7 +175,7 @@ window.SITE = {
       name: { ar: 'منصة أُسَر', en: 'Usra Platform' },
       image: 'assets/web/usra-dashboard.webp', imageW: 792, imageH: 475,
       alt: { ar: 'لوحة تحكم الأسرة المنتجة في منصة أُسَر', en: 'Business dashboard in the Usra platform' },
-      type: { ar: 'منصة ويب · مشروع جماعي', en: 'Web platform · Team project' },
+      type: { ar: 'منصة ويب', en: 'Web platform' },
       badge: { ar: 'منشورة على الإنترنت', en: 'Live online' }, badgeIcon: 'live',
       short: {
         ar: 'منصة تجمع الأسر المنتجة في مكان واحد: لكل أسرة متجر ولوحة تحكم تدير منها منتجاتها وطلباتها، والعميل يتصفح ويطلب ويتابع طلبه.',
@@ -212,7 +214,7 @@ window.SITE = {
       name: { ar: 'RateGames', en: 'RateGames' },
       image: 'assets/web/rategames.webp', imageW: 1200, imageH: 750,
       alt: { ar: 'الصفحة الرئيسية لموقع RateGames', en: 'RateGames home page' },
-      type: { ar: 'موقع ويب · مشروع فردي', en: 'Website · Solo project' },
+      type: { ar: 'موقع ويب', en: 'Website' },
       short: {
         ar: 'موقع لتقييم ألعاب الفيديو ومراجعتها: يعرض كل لعبة مع متوسط تقييمها وعدد مراجعاتها، ويتيح كتابة مراجعة بالنجوم وإضافة ألعاب جديدة.',
         en: 'A video game review site: every game shows its average rating and review count, and visitors can post star reviews and add new games.'
@@ -222,7 +224,9 @@ window.SITE = {
         en: 'Player opinions are scattered across many sites and accounts, so it is hard to see a game’s overall rating quickly before trying it.'
       },
       role: [
-        { ar: 'صمّمت الموقع وبرمجته وقاعدة بياناته كاملة بشكل فردي.', en: 'Designed and built the site and its database on my own.' }
+        { ar: 'بناء قاعدة البيانات وربطها بصفحات PHP لعرض الألعاب وإضافتها وحذفها.', en: 'Built the database and connected it to PHP pages that list, add and delete games.' },
+        { ar: 'تصميم واجهات الموقع وصفحاته بـ HTML وCSS.', en: 'Designed the site’s interface and pages in HTML and CSS.' },
+        { ar: 'برمجة نظام المراجعات وحساب متوسط التقييم لكل لعبة.', en: 'Programmed the review system and the average rating for each game.' }
       ],
       highlights: [
         { ar: 'شريط إحصائيات: عدد الألعاب والمراجعات ومتوسط التقييم العام', en: 'Stats bar: number of games, reviews and the overall average' },
@@ -243,7 +247,7 @@ window.SITE = {
       name: { ar: 'نظام إدارة مكتبة', en: 'Library Management System' },
       image: 'assets/web/library.webp', imageW: 1200, imageH: 750,
       alt: { ar: 'واجهة نظام إدارة المكتبة', en: 'Library Management System interface' },
-      type: { ar: 'تطبيق ويب · مشروع فردي', en: 'Web app · Solo project' },
+      type: { ar: 'تطبيق ويب', en: 'Web app' },
       short: {
         ar: 'تطبيق لإدارة كتب مكتبة صغيرة: إضافة الكتب والبحث الفوري فيها وتبديل حالتها بين متاح ومُعار، مع إحصائيات مباشرة.',
         en: 'An app for managing a small library: add books, search them instantly and switch them between available and borrowed, with live totals.'
@@ -282,7 +286,14 @@ window.SITE = {
         ar: 'نظام لإدارة سجلات الطلاب بعد تسجيل الدخول: إضافة وعرض وتعديل وحذف، مع حفظ البيانات في قاعدة بيانات MySQL.',
         en: 'A student records system behind a login: add, view, edit and delete, with data stored in a MySQL database.'
       },
-      role: [],
+      problem: {
+        ar: 'متابعة بيانات الطلاب في ملفات وجداول متفرقة بطيئة ومعرّضة للأخطاء، ولا تحمي البيانات من الوصول غير المصرّح به.',
+        en: 'Keeping student records in scattered files and spreadsheets is slow, error-prone and leaves the data open to anyone.'
+      },
+      role: [
+        { ar: 'برمجة صفحة تسجيل الدخول وحماية صفحات النظام.', en: 'Built the login page and protected the system’s pages behind it.' },
+        { ar: 'برمجة صفحات الإضافة والعرض والتعديل والحذف وربطها بقاعدة MySQL.', en: 'Built the add, view, edit and delete pages and connected them to MySQL.' }
+      ],
       highlights: [
         { ar: 'تسجيل دخول قبل الوصول إلى البيانات', en: 'Login before accessing the records' },
         { ar: 'عمليات CRUD كاملة على قاعدة البيانات', en: 'Full CRUD operations on the database' }
@@ -299,14 +310,14 @@ window.SITE = {
       name: { ar: 'The Game Knows', en: 'The Game Knows' },
       image: 'assets/games/the-game-knows.webp', imageW: 1268, imageH: 521,
       alt: { ar: 'القائمة الرئيسية للعبة The Game Knows', en: 'Main menu of The Game Knows' },
-      type: { ar: 'لعبة جوال ثلاثية الأبعاد · مشروع فردي', en: '3D mobile game · Solo project' },
+      type: { ar: 'لعبة جوال ثلاثية الأبعاد', en: '3D mobile game' },
       badge: { ar: 'المركز الثالث في الهاكاثون', en: '3rd place, hackathon' }, badgeIcon: 'trophy',
       short: {
         ar: 'لعبة رعب نفسي وألغاز من 20 طابقًا داخل منشأة غامضة. اللعبة تتذكّر ما يفعله اللاعب وتبني ألغازها عليه، وتحدد نهايته من بين ثلاث نهايات.',
         en: 'A psychological horror puzzle game across 20 floors of a mysterious facility. It remembers what the player does, builds puzzles around it and picks one of three endings.'
       },
       role: [
-        { ar: 'صمّمت اللعبة وطوّرتها كاملة بشكل فردي في Unity.', en: 'Designed and built the whole game solo in Unity.' },
+        { ar: 'فكرة اللعبة وقصتها وتصميم طوابقها وألغازها، وبرمجتها في Unity بلغة C#.', en: 'Came up with the concept and story, designed the floors and puzzles, and programmed it in Unity with C#.' },
         { ar: 'طوّرتها بعد الهاكاثون للجوال: التحكم باللمس واللغة الإنجليزية وتحسين الأداء.', en: 'After the hackathon, adapted it for mobile: touch controls, English support and performance work.' },
         { ar: 'بنيت نسختي Windows وAndroid، وفحصت ملف APK في Android Studio قبل تسليمه.', en: 'Built Windows and Android versions and checked the APK in Android Studio before handing it over.' }
       ],
@@ -329,7 +340,7 @@ window.SITE = {
       name: { ar: 'WICK', en: 'WICK' },
       image: 'assets/games/wick.webp', imageW: 1268, imageH: 668,
       alt: { ar: 'القائمة الرئيسية للعبة WICK', en: 'Main menu of WICK' },
-      type: { ar: 'لعبة جوال ثلاثية الأبعاد · مشروع جماعي', en: '3D mobile game · Team project' },
+      type: { ar: 'لعبة جوال ثلاثية الأبعاد', en: '3D mobile game' },
       short: {
         ar: 'لعبة مغامرات ومنصات بطلها شعلة شمعة صغيرة تستكشف عالمًا عملاقًا بالقفز والباركور، وتستخدم ذوبان الشمع وتصلّبه لفتح طرق جديدة.',
         en: 'An adventure platformer starring a small candle flame that explores a giant world through jumps and parkour, melting and hardening wax to open new paths.'
@@ -337,17 +348,17 @@ window.SITE = {
       role: [
         { ar: 'تصميم المراحل 29 إلى 36 وبناؤها في عالمين: الساعة الكبرى والعالم المتجمد.', en: 'Designed and built levels 29–36 across two worlds: the Great Clock and the Frozen World.' },
         { ar: 'المشهد الافتتاحي وربط الأصوات وتوحيد الواجهة.', en: 'The opening cutscene, sound hookup and UI consistency.' },
-        { ar: 'اختبار مراحلي على نسخة الفريق المدموجة وتسليمها.', en: 'Tested my levels on the merged team build and delivered them.' }
+        { ar: 'اختبار مراحلي على النسخة المدموجة من اللعبة وتسليمها.', en: 'Tested my levels on the merged build of the game and delivered them.' }
       ],
       highlights: [
-        { ar: 'ثماني مراحل كاملة من تصميمي ضمن فريق من 7 مطوّرات', en: 'Eight complete levels of my own in a team of 7 developers' },
+        { ar: 'ثماني مراحل كاملة من تصميمي', en: 'Eight complete levels of my own design' },
         { ar: 'مسارات باركور وألغاز وبلورات ذاكرة ونقطة خروج لكل مرحلة', en: 'Parkour paths, puzzles, memory crystals and an exit for every level' }
       ],
       tech: [
-        { ar: 'عمل جماعي عبر فروع GitHub ودمج الأعمال وحل تعارض الملفات', en: 'Teamwork through GitHub branches, merging and resolving file conflicts' }
+        { ar: 'العمل عبر فروع GitHub ودمج التعديلات وحل تعارض الملفات', en: 'Working with GitHub branches, merging changes and resolving file conflicts' }
       ],
       stack: ['Unity', 'C#', 'GitHub Desktop'],
-      status: { ar: 'سلّمت مراحلي؛ اللعبة مشروع فريق مستمر', en: 'My levels delivered; the game is an ongoing team project' },
+      status: { ar: 'سلّمت مراحلي، واللعبة ما زالت قيد التطوير', en: 'My levels delivered; the game is still in development' },
       links: []
     }
   ],
@@ -401,16 +412,16 @@ window.SITE = {
   ],
 
   certificates: [
-    { year: 2026, file: 'unity-robotics-camp.pdf',
+    { year: 2026, date: '2026-09-16', file: 'unity-robotics-camp.pdf',
       name: { ar: 'معسكر محاكاة الروبوتات في Unity', en: 'Unity Robotics Simulation Camp' },
       by: { ar: 'Google Developer Groups on Campus — القصيم', en: 'Google Developer Groups on Campus — Qassim' } },
-    { year: 2026, file: 'satr-csharp-unity-certificates.pdf',
-      name: { ar: 'مسار تطوير الألعاب: C# 101 و102 وUnity 101 و102', en: 'Game development track: C# 101 & 102, Unity 101 & 102' },
+    { year: 2026, date: '2026-09-13', file: 'satr-csharp-unity-certificates.pdf',
+      name: { ar: 'مسار تطوير الألعاب: دورات C# وUnity بمستوييها 101 و102', en: 'Game development track: C# 101 & 102, Unity 101 & 102' },
       by: { ar: 'سطر — أكاديمية طويق', en: 'Satr — Tuwaiq Academy' } },
-    { year: 2025, file: 'oracle-plsql-certificate.pdf',
+    { year: 2025, date: '2025-12-11', file: 'oracle-plsql-certificate.pdf',
       name: { ar: 'Database Programming with PL/SQL', en: 'Database Programming with PL/SQL' },
       by: { ar: 'Oracle Academy', en: 'Oracle Academy' } },
-    { year: 2025, file: 'cisco-certificate.pdf',
+    { year: 2025, date: '2025-01-01', file: 'cisco-certificate.pdf',
       name: { ar: 'IT Essentials', en: 'IT Essentials' },
       by: { ar: 'أكاديمية سيسكو للشبكات', en: 'Cisco Networking Academy' } }
   ]
