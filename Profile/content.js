@@ -43,7 +43,7 @@ window.SITE = {
         { k: 'التخصص', v: 'تطوير الويب، مع خبرة في تطوير الألعاب' },
         { k: 'أدواتي الأساسية', v: 'PHP · MySQL · JavaScript · HTML · CSS' },
         { k: 'اللغات', v: 'العربية · الإنجليزية' },
-        { k: 'التوفر', v: 'متاحة للعمل فورًا' }
+        { k: 'التوفر', v: 'متاحة للعمل' }
       ],
 
       expTitle: 'الخبرة العملية',
@@ -108,7 +108,7 @@ window.SITE = {
         { k: 'Focus', v: 'Web development, with game development experience' },
         { k: 'Core tools', v: 'PHP · MySQL · JavaScript · HTML · CSS' },
         { k: 'Languages', v: 'Arabic · English' },
-        { k: 'Availability', v: 'Available to start now' }
+        { k: 'Availability', v: 'Available for work' }
       ],
 
       expTitle: 'Experience',
