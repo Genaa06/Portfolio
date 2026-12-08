@@ -1,9 +1,9 @@
 # Ghina Alotaibi — Portfolio
 
-Personal portfolio of Ghina Alotaibi, software and game developer in Riyadh.
+Personal portfolio of Ghina Alotaibi, recent graduate and web developer in Riyadh, with game development experience in Unity.
 Bilingual (Arabic / English), hand-built with HTML, CSS and JavaScript. No build step and no dependencies.
 
-Open `Profile/index.html` to view it.
+**Live site:** https://genaa06.github.io/Portfolio/Profile/
 
 ## Structure
 - `Profile/index.html`: page shell and sections
@@ -11,7 +11,8 @@ Open `Profile/index.html` to view it.
 - `Profile/script.js`: rendering and interactions (hero 3D core, project dialog, filters, cursor, reveals)
 - `Profile/styles.css`: design tokens and layout
 - `Profile/assets/`: real screenshots of the games and websites
-- `Profile/CV-Ghina-Alotaibi-EN.pdf`: CV (English), linked from the hero and contact sections
+- `Profile/CV-Ghina-Alotaibi-AR.pdf`, `Profile/CV-Ghina-Alotaibi-EN.pdf`: CV in Arabic and English, linked from the hero and contact sections
+- `index.html`: redirects the main link to `Profile/`
 - `DESIGN.md`: the design system: colours, type, layout, motion rules
 
 ## Adding a project
