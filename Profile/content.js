@@ -10,7 +10,7 @@ window.SITE = {
     githubLabel: 'github.com/Genaa06',
     linkedin: 'https://www.linkedin.com/in/ghina-alotaibi-270059402',
     linkedinLabel: 'linkedin.com/in/ghina-alotaibi-270059402',
-    cv: 'CV-Ghina-Alotaibi-EN.pdf'
+    cv: { ar: 'CV-Ghina-Alotaibi-AR.pdf', en: 'CV-Ghina-Alotaibi-EN.pdf' }
   },
 
   ui: {
@@ -23,7 +23,7 @@ window.SITE = {
       fullName: 'غنى العتيبي',
       role: 'مطوّرة ويب',
       tagline: 'أبني تطبيقات ويب متكاملة من الواجهة إلى قاعدة البيانات، مع خبرة في تطوير الألعاب بمحرك Unity.',
-      ctaWork: 'استكشف أعمالي', ctaContact: 'تواصل معي', cv: 'السيرة الذاتية (EN)', cvAria: 'تحميل السيرة الذاتية بالإنجليزية، ملف PDF',
+      ctaWork: 'استكشف أعمالي', ctaContact: 'تواصل معي', cv: 'السيرة الذاتية', cvGroup: 'تحميل السيرة الذاتية، اختر اللغة', cvAriaAr: 'تحميل السيرة الذاتية بالعربية، ملف PDF', cvAriaEn: 'تحميل السيرة الذاتية بالإنجليزية، ملف PDF',
       heroFacts: [
         { k: 'التدريب التعاوني', v: 'Shafra Games' },
         { k: 'المعدل التراكمي', v: '4.89 / 5' },
@@ -73,7 +73,7 @@ window.SITE = {
 
       contactTitle: 'عندك فرصة أو مشروع؟',
       contactBody: 'يسعدني التواصل مع الشركات وفرق التطوير بخصوص الوظائف والتعاون في الويب أو الألعاب.',
-      copy: 'نسخ البريد', copied: 'تم نسخ البريد', copyFail: 'انسخ البريد يدويًا', cvLong: 'تحميل السيرة الذاتية (EN)',
+      copy: 'نسخ البريد', copied: 'تم نسخ البريد', copyFail: 'انسخ البريد يدويًا', cvAr: 'السيرة الذاتية بالعربية (PDF)', cvEn: 'السيرة الذاتية بالإنجليزية (PDF)',
       location: 'الرياض، المملكة العربية السعودية',
       top: 'العودة للأعلى',
       footerNote: 'صُمّم وبُني يدويًا بـ HTML وCSS وJavaScript.'
@@ -87,7 +87,7 @@ window.SITE = {
       fullName: 'Ghina Alotaibi',
       role: 'Web Developer',
       tagline: 'I build complete web applications, from the interface to the database, with hands-on game development experience in Unity.',
-      ctaWork: 'Explore my work', ctaContact: 'Get in touch', cv: 'Download CV', cvAria: 'Download CV in English, PDF',
+      ctaWork: 'Explore my work', ctaContact: 'Get in touch', cv: 'Download CV', cvGroup: 'Download CV, choose a language', cvAriaAr: 'Download CV in Arabic, PDF', cvAriaEn: 'Download CV in English, PDF',
       heroFacts: [
         { k: 'Co-op training', v: 'Shafra Games' },
         { k: 'GPA', v: '4.89 / 5' },
@@ -137,7 +137,7 @@ window.SITE = {
 
       contactTitle: 'Have a role or a project in mind?',
       contactBody: 'I’d be glad to hear from companies and teams about roles and collaboration in web or game development.',
-      copy: 'Copy email', copied: 'Email copied', copyFail: 'Copy the email manually', cvLong: 'Download CV (PDF)',
+      copy: 'Copy email', copied: 'Email copied', copyFail: 'Copy the email manually', cvAr: 'CV in Arabic (PDF)', cvEn: 'CV in English (PDF)',
       location: 'Riyadh, Saudi Arabia',
       top: 'Back to top',
       footerNote: 'Designed and hand-built with HTML, CSS and JavaScript.'

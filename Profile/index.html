@@ -71,7 +71,11 @@
         <div class="hero-actions">
           <a class="btn btn-primary magnetic" href="#work" data-t="ctaWork">Explore my work</a>
           <a class="btn btn-ghost magnetic" href="#contact" data-t="ctaContact">Get in touch</a>
-          <a class="btn btn-ghost magnetic" data-cv href="CV-Ghina-Alotaibi-EN.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg><span data-t="cv">Download CV</span></a>
+          <div class="cv-pick" role="group" data-t-aria="cvGroup" aria-label="Download CV">
+            <span class="cv-pick-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg><span data-t="cv">Download CV</span></span>
+            <a data-cv="ar" href="CV-Ghina-Alotaibi-AR.pdf" download lang="ar">العربية</a>
+            <a data-cv="en" href="CV-Ghina-Alotaibi-EN.pdf" download lang="en">English</a>
+          </div>
         </div>
       </div>
       <figure class="hero-core" role="img" data-t-aria="coreLabel" aria-label="Interactive object">
@@ -188,9 +192,12 @@
         <li><a id="liLink" class="link-arrow" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11Z"/></svg>
           <span>LinkedIn</span></a></li>
-        <li><a data-cv class="link-arrow" href="CV-Ghina-Alotaibi-EN.pdf" download>
+        <li><a data-cv="ar" class="link-arrow" href="CV-Ghina-Alotaibi-AR.pdf" download>
           <svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>
-          <span data-t="cvLong">Download CV (PDF)</span></a></li>
+          <span data-t="cvAr">Arabic CV (PDF)</span></a></li>
+        <li><a data-cv="en" class="link-arrow" href="CV-Ghina-Alotaibi-EN.pdf" download>
+          <svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>
+          <span data-t="cvEn">English CV (PDF)</span></a></li>
         <li class="loc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-t="location">Riyadh, Saudi Arabia</span></li>
       </ul>
     </div>

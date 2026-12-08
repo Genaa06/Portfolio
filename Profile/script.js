@@ -151,7 +151,7 @@
     const m = $('#mailLink'); m.href = 'mailto:' + S.person.email; $('#mailText').textContent = S.person.email;
     const g = $('#ghLink'); g.href = S.person.github; $('#ghText').textContent = S.person.githubLabel;
     $('#liLink').href = S.person.linkedin;
-    $$('[data-cv]').forEach(a => { a.href = S.person.cv; a.setAttribute('aria-label', T('cvAria')); });
+    $$('[data-cv]').forEach(a => { const k = a.dataset.cv; a.href = S.person.cv[k]; a.setAttribute('aria-label', T(k === 'ar' ? 'cvAriaAr' : 'cvAriaEn')); });
     $('#year').textContent = new Date().getFullYear();
   }
 
